@@ -1,0 +1,396 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: github
+  repo: brandrum/Dinusha
+  branch: main
+
+media_folder: "assets"
+public_folder: "/assets"
+
+media_libraries:
+  default:
+    config:
+      max_file_size: 52428800
+
+collections:
+  - name: "portfolio"
+    label: "Portfolio Projects"
+    files:
+      - name: "projects"
+        label: "All Projects"
+        file: "data/projects.json"
+        editor:
+          preview: false
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            label_singular: "Project"
+            allow_add: true
+            allow_delete: true
+            minimize_collapsed: true
+            summary: "{{fields.title}} · {{fields.category}}"
+            fields:
+              - label: "Project Title"
+                name: "title"
+                widget: "string"
+                required: true
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                default: "film"
+                options:
+                  - { label: "Films & Documentaries", value: "film" }
+                  - { label: "Music Videos", value: "music" }
+                  - { label: "Corporate & Commercials", value: "corp" }
+              - label: "Subtitle / Year Label"
+                name: "label"
+                widget: "string"
+                required: false
+                hint: "Shown above the project title (e.g. Film · 2026, Music Video · Latest, Corporate Commercial)"
+              - label: "Video Link (YouTube or Vimeo)"
+                name: "media"
+                widget: "string"
+                required: true
+                hint: "Paste a YouTube or Vimeo link (e.g. https://youtu.be/xxxx or https://vimeo.com/123456)"
+              - label: "Cover Image (Optional for YouTube)"
+                name: "thumb"
+                widget: "image"
+                required: false
+                media_folder: "assets/covers"
+                public_folder: "/assets/covers"
+                hint: "Leave empty to auto-use the YouTube thumbnail, or upload a custom 16:9 cover image."
+              - label: "Corner Tag / Badge"
+                name: "badge"
+                widget: "string"
+                required: false
+                hint: "Optional badge such as New, Featured, Latest, or Brand Film"
+              - label: "Production Credits"
+                name: "credits"
+                widget: "text"
+                required: false
+                hint: "Separate items with new lines or · (e.g. Director: Dinusha Chamikara)"
+              - label: "Published (Visible on site)"
+                name: "published"
+                widget: "boolean"
+                default: true
+
+  - name: "site_settings"
+    label: "Website Content & Media"
+    files:
+      - name: "site"
+        label: "Homepage, Text, Video & Contact"
+        file: "data/site.json"
+        editor:
+          preview: false
+        fields:
+          - label: "Hero & Background Video"
+            name: "hero"
+            widget: "object"
+            collapsed: false
+            fields:
+              - label: "Background Video File (MP4 / WebM)"
+                name: "video_file"
+                widget: "file"
+                required: false
+                accept: "video/mp4,video/webm,.mp4,.webm"
+                hint: "Upload a compressed MP4 under 50 MB (recommended 10-20 MB for fast loading)."
+              - label: "External Video URL (Optional — overrides file above)"
+                name: "video_url"
+                widget: "string"
+                required: false
+                hint: "Use this if hosting a large MP4 video on Cloudflare R2, Bunny, or CDN."
+              - label: "Hero Video Poster Image"
+                name: "poster"
+                widget: "image"
+                required: false
+                hint: "Shown while the background video loads."
+              - label: "Eyebrow Text"
+                name: "eyebrow"
+                widget: "string"
+              - label: "Headline Line 1 (before highlight)"
+                name: "headline_before"
+                widget: "string"
+                required: false
+              - label: "Headline Highlight Word (gold italic)"
+                name: "headline_highlight"
+                widget: "string"
+                required: false
+              - label: "Headline Line 2"
+                name: "headline_line2"
+                widget: "string"
+                required: false
+              - label: "Subtitle Bold Lead"
+                name: "sub_bold"
+                widget: "string"
+                required: false
+              - label: "Subtitle Text"
+                name: "sub_text"
+                widget: "text"
+              - label: "Primary Button Label"
+                name: "cta_primary_label"
+                widget: "string"
+              - label: "Secondary Button Label"
+                name: "cta_secondary_label"
+                widget: "string"
+
+          - label: "Featured Film Showcase"
+            name: "featured"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Section Kicker"
+                name: "kicker"
+                widget: "string"
+              - label: "Badge Text"
+                name: "badge"
+                widget: "string"
+                required: false
+              - label: "Play Label Prefix"
+                name: "action_prefix"
+                widget: "string"
+              - label: "Film Title"
+                name: "title"
+                widget: "string"
+              - label: "Year Suffix"
+                name: "year_suffix"
+                widget: "string"
+                required: false
+              - label: "Modal Category Label"
+                name: "label"
+                widget: "string"
+              - label: "Poster / Cover Image"
+                name: "poster"
+                widget: "image"
+              - label: "Video Link (YouTube or Vimeo)"
+                name: "media"
+                widget: "string"
+              - label: "Production Credits"
+                name: "credits"
+                widget: "text"
+                required: false
+
+          - label: "Brand Partners"
+            name: "brands"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Section Label"
+                name: "label"
+                widget: "string"
+              - label: "Partner Logos"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.name}}"
+                fields:
+                  - label: "Brand Name"
+                    name: "name"
+                    widget: "string"
+                  - label: "Built-in Vector Preset (leave empty for custom uploaded logo)"
+                    name: "preset"
+                    widget: "select"
+                    required: false
+                    default: ""
+                    options:
+                      - { label: "None / Custom Logo", value: "" }
+                      - { label: "AMW", value: "amw" }
+                      - { label: "SLIIT", value: "sliit" }
+                      - { label: "Tradin Organic", value: "tradin" }
+                      - { label: "Dolcea Italia", value: "dolcea" }
+                      - { label: "Maass Luxury", value: "maass" }
+                      - { label: "Goodfolks", value: "goodfolks" }
+                      - { label: "HuntersLK", value: "hunterslk" }
+                      - { label: "Daibyakurenji", value: "daibyakurenji" }
+                  - label: "Custom Logo Image (optional)"
+                    name: "logo_image"
+                    widget: "image"
+                    required: false
+
+          - label: "Portfolio Section Labels"
+            name: "portfolio"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Kicker"
+                name: "kicker"
+                widget: "string"
+              - label: "Heading"
+                name: "heading"
+                widget: "string"
+              - label: "Films Tab Label"
+                name: "tab_film"
+                widget: "string"
+              - label: "Music Videos Tab Label"
+                name: "tab_music"
+                widget: "string"
+              - label: "Corporate Tab Label"
+                name: "tab_corp"
+                widget: "string"
+
+          - label: "About Section"
+            name: "about"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Kicker"
+                name: "kicker"
+                widget: "string"
+              - label: "Lead Statement"
+                name: "lead"
+                widget: "text"
+              - label: "Bio Paragraphs (supports **bold** and *italic*)"
+                name: "paragraphs"
+                widget: "list"
+                field:
+                  label: "Paragraph"
+                  name: "paragraph"
+                  widget: "text"
+              - label: "BTS Portrait Photo"
+                name: "photo"
+                widget: "image"
+              - label: "BTS Photo Alt Description"
+                name: "photo_alt"
+                widget: "string"
+                required: false
+              - label: "Key Stats"
+                name: "stats"
+                widget: "list"
+                summary: "{{fields.value}} — {{fields.label}}"
+                fields:
+                  - label: "Number / Value"
+                    name: "value"
+                    widget: "string"
+                  - label: "Label"
+                    name: "label"
+                    widget: "string"
+
+          - label: "Services Section"
+            name: "services"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Kicker"
+                name: "kicker"
+                widget: "string"
+              - label: "Heading"
+                name: "heading"
+                widget: "string"
+              - label: "Service Items"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - label: "Service Title"
+                    name: "title"
+                    widget: "string"
+                  - label: "Description"
+                    name: "description"
+                    widget: "text"
+
+          - label: "Booking Section"
+            name: "booking"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Kicker"
+                name: "kicker"
+                widget: "string"
+              - label: "Heading"
+                name: "heading"
+                widget: "string"
+              - label: "Intro Paragraph 1"
+                name: "intro_1"
+                widget: "text"
+              - label: "Intro Paragraph 2"
+                name: "intro_2"
+                widget: "text"
+
+          - label: "Contact Details"
+            name: "contact"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Kicker"
+                name: "kicker"
+                widget: "string"
+              - label: "Heading"
+                name: "heading"
+                widget: "string"
+              - label: "Intro Line"
+                name: "intro"
+                widget: "text"
+              - label: "Email Address"
+                name: "email"
+                widget: "string"
+              - label: "WhatsApp Digits (with country code, no +)"
+                name: "whatsapp_digits"
+                widget: "string"
+              - label: "Phone / WhatsApp Display Number"
+                name: "phone_label"
+                widget: "string"
+              - label: "Location"
+                name: "location"
+                widget: "string"
+
+          - label: "Social Media Links"
+            name: "socials"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Instagram URL"
+                name: "instagram"
+                widget: "string"
+                required: false
+              - label: "Facebook URL"
+                name: "facebook"
+                widget: "string"
+                required: false
+              - label: "TikTok URL"
+                name: "tiktok"
+                widget: "string"
+                required: false
+              - label: "YouTube URL"
+                name: "youtube"
+                widget: "string"
+                required: false
+
+          - label: "Header & Navigation"
+            name: "header"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Brand Name"
+                name: "brand_name"
+                widget: "string"
+              - label: "Navbar Logo"
+                name: "logo"
+                widget: "image"
+              - label: "Topbar CTA Button Text"
+                name: "cta_label"
+                widget: "string"
+
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Copyright Line"
+                name: "copyright"
+                widget: "string"
+
+          - label: "SEO & Page Meta"
+            name: "seo"
+            widget: "object"
+            collapsed: true
+            fields:
+              - label: "Page Title"
+                name: "title"
+                widget: "string"
+              - label: "Meta Description"
+                name: "description"
+                widget: "text"
+              - label: "Social Share Image (OG Image)"
+                name: "og_image"
+                widget: "image"
+                required: false

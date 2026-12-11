@@ -1,0 +1,314 @@
+{
+  "projects": [
+    {
+      "title": "Apteral",
+      "category": "film",
+      "label": "Film · 2023",
+      "media": "https://youtu.be/ibuRbjv6IG8",
+      "thumb": "",
+      "badge": "Featured",
+      "credits": "Director: Dinusha Chamikara\nCast: Keshan Shashindra, Dharmapriya Dias, Ranga Herath, Awanthi Aponsu\nProducer: Thilanka Fernando · AD: Sahan Dahanayake\nMusic: Ryo Hera · PM: Sawindi Mapalagama",
+      "published": true
+    },
+    {
+      "title": "A Stranger’s Rhythm",
+      "category": "film",
+      "label": "Film · 2024",
+      "media": "https://vimeo.com/1207798341",
+      "thumb": "/assets/covers/strangers-rhythm.jpg",
+      "badge": "",
+      "credits": "Director: Jazmine Zain\nDOP & Editor: Dinusha Chamikara\nAssistant Camera: Sahan Dahanayake\nCast: Jagath Chamila",
+      "published": true
+    },
+    {
+      "title": "Agonal",
+      "category": "film",
+      "label": "Film · 2024",
+      "media": "https://vimeo.com/1207794057",
+      "thumb": "/assets/covers/agonal.jpg",
+      "badge": "",
+      "credits": "Director: Sumudu Chathuranga\nDOP & Editor: Dinusha Chamikara\nAssistant Camera: Sahan Dahanayake\nCast: Niwarthana Dewage",
+      "published": true
+    },
+    {
+      "title": "Nubata Adarei",
+      "category": "film",
+      "label": "Film · 2026",
+      "media": "https://youtu.be/CFsZzialg8g",
+      "thumb": "",
+      "badge": "New",
+      "credits": "Written, Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Melody: Ushain Nirodh · Music Producer: Ashan Gallage\nAC: Lakshan Perera · Gaffer: Sanjeewa Nishshanka · Pathi Camera Rentals",
+      "published": true
+    },
+    {
+      "title": "Beauty With a Purpose — Prathibha Liyanaarachchi",
+      "category": "film",
+      "label": "Film",
+      "media": "https://youtu.be/NjWjqmWgSj8",
+      "thumb": "",
+      "badge": "",
+      "credits": "Director, Editor & Colorist: Dinusha Chamikara\nDOP: Nilanga Pathirana · AC: Lakshan Perera\nKey Grip: Chamindu Lakshan · Additional Shots: Shan Priyanga",
+      "published": true
+    },
+    {
+      "title": "Myoshinji Temple, Japan",
+      "category": "film",
+      "label": "Documentary",
+      "media": "https://youtu.be/tJnScOmyPas",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP & Editor: Dinusha Chamikara\nProduction: Daibyakurenji Production\nCoordination: Kanko Seiken & Arima Seiho · AD: Dileepa Ryojun",
+      "published": true
+    },
+    {
+      "title": "The White Lotus",
+      "category": "film",
+      "label": "Short Film",
+      "media": "https://youtu.be/rWFgU_1zFbY",
+      "thumb": "",
+      "badge": "",
+      "credits": "Written & Directed (with Ryo Hera), DOP, Editor & Colorist: Dinusha Chamikara\nCast: Ranga Herath & Dileepa Ryojun\nAC: Sahan Dahanayake · Logistics: Dasun Anjula",
+      "published": true
+    },
+    {
+      "title": "Ra Sande — Seven Wings",
+      "category": "music",
+      "label": "Music Video · Latest",
+      "media": "https://youtu.be/Cd-wF_sPrDU",
+      "thumb": "",
+      "badge": "Latest",
+      "credits": "Directed & Edited by Dinusha Chamikara\nBand: Seven Wings · Artists: Lavan Abhishek & Shanaka Udeesha",
+      "published": true
+    },
+    {
+      "title": "Numbamai Sondure",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/DA7wh7ZKpqk",
+      "thumb": "",
+      "badge": "",
+      "credits": "Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtiste, Lyrics & Melody: Sandaru Piyumangana · Music/Mix/Master: Amith Guru\nGuitars: Prakash Ranasinghe · Flutes: Wayanaka Perera · Art Director: Rangajith Abeysuriya",
+      "published": true
+    },
+    {
+      "title": "Paaduwe — Madhuka Wijesinghe",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/ThzmXmylZAA",
+      "thumb": "",
+      "badge": "",
+      "credits": "Written & Directed, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Music: Madhuka Wijesinghe · Mastered: RapZilla - LKM\nDOP: Nilanga Pathirana · AC: Lakshan Perera · Pathi Camera Rentals",
+      "published": true
+    },
+    {
+      "title": "Api Aye Hamuwela — Uvindu Ayshcharya Ft. @DILUBeats",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/2yGMZAgqrVM",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP: Dinusha Chamikara · Director: Nethsara Muthugala\nStarring: Uvindu Ayshcharya, Suhandi Wosadi · Production: Cinequest Studio\nADs: Ruvindu Niroda, Krishantha Sandaruwan · Gaffer: Sithmina Gunathilaka",
+      "published": true
+    },
+    {
+      "title": "Balaporoththuwak | SIMPSON'S",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/dvqLkAhgti4",
+      "thumb": "",
+      "badge": "",
+      "credits": "Screenplay, Direction, DOP, Editor & Colorist: Dinusha Chamikara\nVocals/Lyrics: @ryohera · Music Producer/Mix/Master: @LeeOnline\nProducers: @MahesriYoga, Rasangi Rathnayake · Gaffer: Sithmina Gunathilake",
+      "published": true
+    },
+    {
+      "title": "Nubata Adarei — Ushain Nirodh",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/TXp4ybC4DYs",
+      "thumb": "",
+      "badge": "",
+      "credits": "Written, Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Melody: Ushain Nirodh · Music Producer: Ashan Gallage\nAC: Lakshan Perera · Gaffer: Sanjeewa Nishshanka",
+      "published": true
+    },
+    {
+      "title": "Heena Potha — Ramidu",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/67Ej-RC_Qs4",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP: Dinusha Chamikara · A Film by Nethsara Muthugala\nStarring: Ramidu Yashmintha, Wageesha Salgado, Ruvindu Nirodha, Kusal Subasingha\nProduction: Cinequest Studio · AC: Lakshan Perera",
+      "published": true
+    },
+    {
+      "title": "Eka Mohothak — Ushain x Ushith",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/LSCx8JJEuVQ",
+      "thumb": "",
+      "badge": "",
+      "credits": "Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist: Ushain Nirodh · Rap: Ushith Nishankaarachchi\nProduced: Diluk Vishmika [ND studio] · AC: Lakshan Perera",
+      "published": true
+    },
+    {
+      "title": "Sanda Kathawak — Lavan Abhishek",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/rxXQzMRBMIU",
+      "thumb": "",
+      "badge": "",
+      "credits": "Director, Script & Cinematography: Dinusha Chamikara\nArtist: @LavanAbhishek · Music: @nimeshkulasinghe · Lyrics: Kusala Vidanapatirana\nStarring: Geethma Bandara · PM: Chamod Fernando",
+      "published": true
+    },
+    {
+      "title": "Kelwiz — Denuwan",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/V0Sfr9bNS0o",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: Kelwiz · Written by: Kavindu Mathnagaweera\nDirected by: Ryo Hera",
+      "published": true
+    },
+    {
+      "title": "Ganata Hadila — RapZilla-LKM",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/fFNfjAsu2ps",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nMusic/Melody/Mix & Master: RapZilla-LKM · Lyrics: Dinesh Saranga\nDirector: RyoHera · Producer: Thilanka Fernando",
+      "published": true
+    },
+    {
+      "title": "Popcorn — Azim Ousman x Dilo x OOSeven",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/8kEACdMpUI4",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP, Colorist & Editor: Dinusha Chamikara\nDirector: Ryo Hera · Producer: Thilanka Fernando · Production House: Wize TV\nCast: Azim Ousman, Dilochana Perera, Jayan Madhushri, Ranga Herath, Tharindu Sanjaya",
+      "published": true
+    },
+    {
+      "title": "Giridevi — RapZilla-LKM & MasterD",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/PUDCXQ77ELU",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: RapZilla-LKM & MasterD · Music: Akira Da Rapwolf\nDirector: Ryo Hera · Lyrics: Ranga Rathnayake, Dinesh Saranga, Daham Kuruppu",
+      "published": true
+    },
+    {
+      "title": "Ape Thaale — Azim Ousman, DKM, Kelwiz & NST",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/P4lLHhdLtZI",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP, Colorist & Editor: Dinusha Chamikara\nMusic/Mix/Master: Azim Ousman · Director: Ryo Hera\nVFX: Asanka Fernando · Producer: Thilanka Fernando · Production House: Wize TV",
+      "published": true
+    },
+    {
+      "title": "Jodu Dama — RapZilla-LKM x Anjali Rajkumar",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/m8wumLpo6LE",
+      "thumb": "",
+      "badge": "",
+      "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: RapZilla-LKM & Anjali Kumar · Lyrics: Dinesh Saranga\nDirector: Ryo Hera-LKM · Producer: Thilanka Fernando",
+      "published": true
+    },
+    {
+      "title": "Обійми",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/ncYqTwakgqg",
+      "thumb": "",
+      "badge": "",
+      "credits": "Dinusha Chamikara Films Production",
+      "published": true
+    },
+    {
+      "title": "Arumosum — Hera",
+      "category": "music",
+      "label": "Music Video",
+      "media": "https://youtu.be/UPTD_0Q--5g",
+      "thumb": "",
+      "badge": "",
+      "credits": "Dinusha Chamikara Films Production",
+      "published": true
+    },
+    {
+      "title": "Tradin Organic",
+      "category": "corp",
+      "label": "Corporate Commercial",
+      "media": "https://vimeo.com/1207856578",
+      "thumb": "/assets/covers/tradin-organic.jpg",
+      "badge": "Brand Film",
+      "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nAgency: HuntersLK\nClient: Tradin Organic Agriculture",
+      "published": true
+    },
+    {
+      "title": "Dolcea Italia — Women’s Day",
+      "category": "corp",
+      "label": "Corporate",
+      "media": "https://vimeo.com/1207841068",
+      "thumb": "/assets/covers/dolcea-womens.jpg",
+      "badge": "",
+      "credits": "Directed by & DOP: Dinusha Chamikara\nAgency: Pixel\nClient: Dolcea Italia",
+      "published": true
+    },
+    {
+      "title": "Goodfolks Promo",
+      "category": "corp",
+      "label": "Corporate",
+      "media": "https://vimeo.com/1207818124",
+      "thumb": "/assets/covers/goodfolks.jpg",
+      "badge": "",
+      "credits": "Directed by, DOP, Editor & Colorist: Dinusha Chamikara\nClient: Goodfolks Private Limited",
+      "published": true
+    },
+    {
+      "title": "Maass Luxury",
+      "category": "corp",
+      "label": "Corporate",
+      "media": "https://vimeo.com/1207812163",
+      "thumb": "/assets/covers/maass-luxury.jpg",
+      "badge": "",
+      "credits": "Directed by: Dinusha Chamikara\nClient: Maass Luxury",
+      "published": true
+    },
+    {
+      "title": "AMW — Associated Motorways",
+      "category": "corp",
+      "label": "Corporate",
+      "media": "https://vimeo.com/1207821132",
+      "thumb": "/assets/covers/amw.jpg",
+      "badge": "",
+      "credits": "Directed by & DOP: Dinusha Chamikara\nAgency: HuntersLK\nClient: AMW — Associated Motorways Private Limited",
+      "published": true
+    },
+    {
+      "title": "SLIIT Convocation",
+      "category": "corp",
+      "label": "Corporate · Event",
+      "media": "https://vimeo.com/1002160764",
+      "thumb": "/assets/covers/sliit.jpg",
+      "badge": "",
+      "credits": "Event After-Movie\nClient: SLIIT (Sri Lanka Institute of Information Technology)",
+      "published": true
+    },
+    {
+      "title": "Dolcea Italia — Christmas Market",
+      "category": "corp",
+      "label": "Corporate",
+      "media": "https://vimeo.com/1207836668",
+      "thumb": "/assets/covers/dolcea-xmas.jpg",
+      "badge": "",
+      "credits": "DOP: Dinusha Chamikara\nClient: Dolcea Italia",
+      "published": true
+    }
+  ]
+}

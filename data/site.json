@@ -1,0 +1,119 @@
+{
+  "seo": {
+    "title": "Dinusha Chamikara | Film Director & Cinematographer",
+    "description": "Dinusha Chamikara Films — Sri Lankan film director, cinematographer, and scriptwriter. Films, music videos, and corporate commercials.",
+    "og_image": "/assets/logo-full.png"
+  },
+  "header": {
+    "brand_name": "Dinusha Chamikara",
+    "logo": "/assets/logo-mark.png",
+    "cta_label": "book a shoot"
+  },
+  "hero": {
+    "video_file": "/assets/hero-bg.mp4",
+    "video_url": "",
+    "poster": "https://i.ytimg.com/vi/ibuRbjv6IG8/maxresdefault.jpg",
+    "eyebrow": "Colombo, Sri Lanka · Visual Poetry in Motion",
+    "headline_before": "Stories in",
+    "headline_highlight": "light",
+    "headline_line2": "& motion.",
+    "sub_bold": "Director & cinematographer",
+    "sub_text": "crafting films, music videos, and commercials people remember.",
+    "cta_primary_label": "See selected work",
+    "cta_secondary_label": "Start a project"
+  },
+  "socials": {
+    "instagram": "https://www.instagram.com/dinushachamikara/",
+    "facebook": "https://www.facebook.com/din.cham.5/",
+    "tiktok": "https://www.tiktok.com/@dinushachamikara",
+    "youtube": "https://www.youtube.com/channel/UC0-zTfuUxX2VOt0n7Asg7Cw"
+  },
+  "brands": {
+    "label": "Selected Brands & Production Partners",
+    "items": [
+      { "name": "Associated Motorways (AMW)", "preset": "amw", "logo_image": "" },
+      { "name": "SLIIT", "preset": "sliit", "logo_image": "" },
+      { "name": "Tradin Organic Agriculture", "preset": "tradin", "logo_image": "" },
+      { "name": "Dolcea Italia", "preset": "dolcea", "logo_image": "" },
+      { "name": "Maass Luxury", "preset": "maass", "logo_image": "" },
+      { "name": "Goodfolks Private Limited", "preset": "goodfolks", "logo_image": "" },
+      { "name": "HuntersLK", "preset": "hunterslk", "logo_image": "" },
+      { "name": "Daibyakurenji", "preset": "daibyakurenji", "logo_image": "" }
+    ]
+  },
+  "featured": {
+    "kicker": "Featured Debut Film · Festival Selection",
+    "badge": "Featured Film",
+    "action_prefix": "Watch",
+    "title": "Apteral",
+    "year_suffix": "(2023)",
+    "label": "Film · 2023",
+    "poster": "https://i.ytimg.com/vi/ibuRbjv6IG8/maxresdefault.jpg",
+    "media": "https://youtu.be/ibuRbjv6IG8",
+    "credits": "Director: Dinusha Chamikara\nCast: Keshan Shashindra, Dharmapriya Dias, Ranga Herath, Awanthi Aponsu\nProducer: Thilanka Fernando · AD: Sahan Dahanayake\nMusic: Ryo Hera · PM: Sawindi Mapalagama"
+  },
+  "portfolio": {
+    "kicker": "Portfolio",
+    "heading": "Selected work",
+    "tab_film": "Films",
+    "tab_music": "Music Videos",
+    "tab_corp": "Corporate"
+  },
+  "about": {
+    "kicker": "About Dinusha",
+    "lead": "Creating meaningful stories through visual language — from concept to screen.",
+    "paragraphs": [
+      "Dinusha Chamikara is an independent filmmaker, director, and cinematographer working across music videos, short films, corporate commercials, documentaries, and branded visual content.",
+      "Beginning his craft at the **Nalanda College Photographic Art Society** and graduating from the **National Film Corporation of Sri Lanka**, he has contributed to major productions reaching millions of viewers — including the 1M+ view music video *Sallala Bambaru*, festival-featured debut short film *Apteral*, and recent releases *Nubata Adarei* and *Ra Sande*.",
+      "Alongside narrative cinema, Dinusha collaborates closely with corporate brands in Sri Lanka and Japan, infusing every frame with cinematic finesse."
+    ],
+    "photo": "/assets/about-bts.jpg",
+    "photo_alt": "Dinusha Chamikara operating a cinema camera rig on set",
+    "stats": [
+      { "value": "17+", "label": "Music videos" },
+      { "value": "7", "label": "Films & docs" },
+      { "value": "8+", "label": "Brand projects" },
+      { "value": "2", "label": "Countries filmed" }
+    ]
+  },
+  "services": {
+    "kicker": "Capabilities",
+    "heading": "What I make",
+    "items": [
+      {
+        "title": "Music videos",
+        "description": "Concept, direction, cinematography, and color grading for artists and labels."
+      },
+      {
+        "title": "Commercials",
+        "description": "Brand films, promos, event after-movies, and product stories."
+      },
+      {
+        "title": "Films",
+        "description": "Short films and documentaries, from script to festival screen."
+      },
+      {
+        "title": "Cinematography",
+        "description": "Director of photography for your crew or production house."
+      }
+    ]
+  },
+  "booking": {
+    "kicker": "Start a project",
+    "heading": "Book a shoot",
+    "intro_1": "Tell me about your project, your dates, and your budget. I’ll reply with ideas, availability, and a quote.",
+    "intro_2": "Prefer to talk first? Reach out directly via email or WhatsApp below."
+  },
+  "contact": {
+    "kicker": "Get in touch",
+    "heading": "Contact",
+    "intro": "Questions, collaborations, or a quick hello. Reach out any way you like.",
+    "email": "info@dinushachamikara.com",
+    "whatsapp_digits": "94721377149",
+    "phone_label": "+94 72 1377 149",
+    "location": "Colombo, Sri Lanka — available worldwide"
+  },
+  "footer": {
+    "copyright": "© 2026 Dinusha Chamikara Films"
+  }
+}

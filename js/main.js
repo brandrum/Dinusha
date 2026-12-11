@@ -4,325 +4,553 @@ const CONFIG = {
   whatsappLabel: "+94 72 1377 149"
 };
 
-// [cat, label, title, thumb (local path or yt:ID), media ("yt:ID" or "vm:ID"), fullCredits, badge]
-const PROJECTS = [
-  // Films (7)
-  [
-    "film",
-    "Film · 2023",
-    "Apteral",
-    "yt:ibuRbjv6IG8",
-    "yt:ibuRbjv6IG8",
-    "Director: Dinusha Chamikara\nCast: Keshan Shashindra, Dharmapriya Dias, Ranga Herath, Awanthi Aponsu\nProducer: Thilanka Fernando · AD: Sahan Dahanayake\nMusic: Ryo Hera · PM: Sawindi Mapalagama",
-    "Featured"
-  ],
-  [
-    "film",
-    "Film · 2024",
-    "A Stranger’s Rhythm",
-    "assets/covers/strangers-rhythm.jpg",
-    "vm:1207798341",
-    "Director: Jazmine Zain\nDOP & Editor: Dinusha Chamikara\nAssistant Camera: Sahan Dahanayake\nCast: Jagath Chamila",
-    ""
-  ],
-  [
-    "film",
-    "Film · 2024",
-    "Agonal",
-    "assets/covers/agonal.jpg",
-    "vm:1207794057",
-    "Director: Sumudu Chathuranga\nDOP & Editor: Dinusha Chamikara\nAssistant Camera: Sahan Dahanayake\nCast: Niwarthana Dewage",
-    ""
-  ],
-  [
-    "film",
-    "Film · 2026",
-    "Nubata Adarei",
-    "yt:CFsZzialg8g",
-    "yt:CFsZzialg8g",
-    "Written, Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Melody: Ushain Nirodh · Music Producer: Ashan Gallage\nAC: Lakshan Perera · Gaffer: Sanjeewa Nishshanka · Pathi Camera Rentals",
-    "New"
-  ],
-  [
-    "film",
-    "Film",
-    "Beauty With a Purpose — Prathibha Liyanaarachchi",
-    "yt:NjWjqmWgSj8",
-    "yt:NjWjqmWgSj8",
-    "Director, Editor & Colorist: Dinusha Chamikara\nDOP: Nilanga Pathirana · AC: Lakshan Perera\nKey Grip: Chamindu Lakshan · Additional Shots: Shan Priyanga",
-    ""
-  ],
-  [
-    "film",
-    "Documentary",
-    "Myoshinji Temple, Japan",
-    "yt:tJnScOmyPas",
-    "yt:tJnScOmyPas",
-    "DOP & Editor: Dinusha Chamikara\nProduction: Daibyakurenji Production\nCoordination: Kanko Seiken & Arima Seiho · AD: Dileepa Ryojun",
-    ""
-  ],
-  [
-    "film",
-    "Short Film",
-    "The White Lotus",
-    "yt:rWFgU_1zFbY",
-    "yt:rWFgU_1zFbY",
-    "Written & Directed (with Ryo Hera), DOP, Editor & Colorist: Dinusha Chamikara\nCast: Ranga Herath & Dileepa Ryojun\nAC: Sahan Dahanayake · Logistics: Dasun Anjula",
-    ""
-  ],
+let PROJECTS = [];
+let FEATURED_ITEM = {
+  title: "Apteral",
+  label: "Film · 2023",
+  media: "https://youtu.be/ibuRbjv6IG8",
+  credits: "Director: Dinusha Chamikara\nCast: Keshan Shashindra, Dharmapriya Dias, Ranga Herath, Awanthi Aponsu\nProducer: Thilanka Fernando · AD: Sahan Dahanayake\nMusic: Ryo Hera · PM: Sawindi Mapalagama"
+};
+let activeFilter = "film";
+let portfolioLabels = { film: "Films", music: "Music Videos", corp: "Corporate" };
 
-  // Music Videos (17)
-  [
-    "music",
-    "Music Video · Latest",
-    "Ra Sande — Seven Wings",
-    "yt:Cd-wF_sPrDU",
-    "yt:Cd-wF_sPrDU",
-    "Directed & Edited by Dinusha Chamikara\nBand: Seven Wings · Artists: Lavan Abhishek & Shanaka Udeesha",
-    "Latest"
-  ],
-  [
-    "music",
-    "Music Video",
-    "Numbamai Sondure",
-    "yt:DA7wh7ZKpqk",
-    "yt:DA7wh7ZKpqk",
-    "Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtiste, Lyrics & Melody: Sandaru Piyumangana · Music/Mix/Master: Amith Guru\nGuitars: Prakash Ranasinghe · Flutes: Wayanaka Perera · Art Director: Rangajith Abeysuriya",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Paaduwe — Madhuka Wijesinghe",
-    "yt:ThzmXmylZAA",
-    "yt:ThzmXmylZAA",
-    "Written & Directed, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Music: Madhuka Wijesinghe · Mastered: RapZilla - LKM\nDOP: Nilanga Pathirana · AC: Lakshan Perera · Pathi Camera Rentals",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Api Aye Hamuwela — Uvindu Ayshcharya Ft. @DILUBeats",
-    "yt:2yGMZAgqrVM",
-    "yt:2yGMZAgqrVM",
-    "DOP: Dinusha Chamikara · Director: Nethsara Muthugala\nStarring: Uvindu Ayshcharya, Suhandi Wosadi · Production: Cinequest Studio\nADs: Ruvindu Niroda, Krishantha Sandaruwan · Gaffer: Sithmina Gunathilaka",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Balaporoththuwak | SIMPSON'S",
-    "yt:dvqLkAhgti4",
-    "yt:dvqLkAhgti4",
-    "Screenplay, Direction, DOP, Editor & Colorist: Dinusha Chamikara\nVocals/Lyrics: @ryohera · Music Producer/Mix/Master: @LeeOnline\nProducers: @MahesriYoga, Rasangi Rathnayake · Gaffer: Sithmina Gunathilake",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Nubata Adarei — Ushain Nirodh",
-    "yt:TXp4ybC4DYs",
-    "yt:TXp4ybC4DYs",
-    "Written, Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Melody: Ushain Nirodh · Music Producer: Ashan Gallage\nAC: Lakshan Perera · Gaffer: Sanjeewa Nishshanka",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Heena Potha — Ramidu",
-    "yt:67Ej-RC_Qs4",
-    "yt:67Ej-RC_Qs4",
-    "DOP: Dinusha Chamikara · A Film by Nethsara Muthugala\nStarring: Ramidu Yashmintha, Wageesha Salgado, Ruvindu Nirodha, Kusal Subasingha\nProduction: Cinequest Studio · AC: Lakshan Perera",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Eka Mohothak — Ushain x Ushith",
-    "yt:LSCx8JJEuVQ",
-    "yt:LSCx8JJEuVQ",
-    "Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist: Ushain Nirodh · Rap: Ushith Nishankaarachchi\nProduced: Diluk Vishmika [ND studio] · AC: Lakshan Perera",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Sanda Kathawak — Lavan Abhishek",
-    "yt:rxXQzMRBMIU",
-    "yt:rxXQzMRBMIU",
-    "Director, Script & Cinematography: Dinusha Chamikara\nArtist: @LavanAbhishek · Music: @nimeshkulasinghe · Lyrics: Kusala Vidanapatirana\nStarring: Geethma Bandara · PM: Chamod Fernando",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Kelwiz — Denuwan",
-    "yt:V0Sfr9bNS0o",
-    "yt:V0Sfr9bNS0o",
-    "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: Kelwiz · Written by: Kavindu Mathnagaweera\nDirected by: Ryo Hera",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Ganata Hadila — RapZilla-LKM",
-    "yt:fFNfjAsu2ps",
-    "yt:fFNfjAsu2ps",
-    "DOP, Editor & Colorist: Dinusha Chamikara\nMusic/Melody/Mix & Master: RapZilla-LKM · Lyrics: Dinesh Saranga\nDirector: RyoHera · Producer: Thilanka Fernando",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Popcorn — Azim Ousman x Dilo x OOSeven",
-    "yt:8kEACdMpUI4",
-    "yt:8kEACdMpUI4",
-    "DOP, Colorist & Editor: Dinusha Chamikara\nDirector: Ryo Hera · Producer: Thilanka Fernando · Production House: Wize TV\nCast: Azim Ousman, Dilochana Perera, Jayan Madhushri, Ranga Herath, Tharindu Sanjaya",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Giridevi — RapZilla-LKM & MasterD",
-    "yt:PUDCXQ77ELU",
-    "yt:PUDCXQ77ELU",
-    "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: RapZilla-LKM & MasterD · Music: Akira Da Rapwolf\nDirector: Ryo Hera · Lyrics: Ranga Rathnayake, Dinesh Saranga, Daham Kuruppu",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Ape Thaale — Azim Ousman, DKM, Kelwiz & NST",
-    "yt:P4lLHhdLtZI",
-    "yt:P4lLHhdLtZI",
-    "DOP, Colorist & Editor: Dinusha Chamikara\nMusic/Mix/Master: Azim Ousman · Director: Ryo Hera\nVFX: Asanka Fernando · Producer: Thilanka Fernando · Production House: Wize TV",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Jodu Dama — RapZilla-LKM x Anjali Rajkumar",
-    "yt:m8wumLpo6LE",
-    "yt:m8wumLpo6LE",
-    "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: RapZilla-LKM & Anjali Kumar · Lyrics: Dinesh Saranga\nDirector: Ryo Hera-LKM · Producer: Thilanka Fernando",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Обійми",
-    "yt:ncYqTwakgqg",
-    "yt:ncYqTwakgqg",
-    "Dinusha Chamikara Films Production",
-    ""
-  ],
-  [
-    "music",
-    "Music Video",
-    "Arumosum — Hera",
-    "yt:UPTD_0Q--5g",
-    "yt:UPTD_0Q--5g",
-    "Dinusha Chamikara Films Production",
-    ""
-  ],
+const byId = id => document.getElementById(id);
 
-  // Corporate (7)
-  [
-    "corp",
-    "Corporate Commercial",
-    "Tradin Organic",
-    "assets/covers/tradin-organic.jpg",
-    "vm:1207856578",
-    "DOP, Editor & Colorist: Dinusha Chamikara\nAgency: HuntersLK\nClient: Tradin Organic Agriculture",
-    "Brand Film"
-  ],
-  [
-    "corp",
-    "Corporate",
-    "Dolcea Italia — Women’s Day",
-    "assets/covers/dolcea-womens.jpg",
-    "vm:1207841068",
-    "Directed by & DOP: Dinusha Chamikara\nAgency: Pixel\nClient: Dolcea Italia",
-    ""
-  ],
-  [
-    "corp",
-    "Corporate",
-    "Goodfolks Promo",
-    "assets/covers/goodfolks.jpg",
-    "vm:1207818124",
-    "Directed by, DOP, Editor & Colorist: Dinusha Chamikara\nClient: Goodfolks Private Limited",
-    ""
-  ],
-  [
-    "corp",
-    "Corporate",
-    "Maass Luxury",
-    "assets/covers/maass-luxury.jpg",
-    "vm:1207812163",
-    "Directed by: Dinusha Chamikara\nClient: Maass Luxury",
-    ""
-  ],
-  [
-    "corp",
-    "Corporate",
-    "AMW — Associated Motorways",
-    "assets/covers/amw.jpg",
-    "vm:1207821132",
-    "Directed by & DOP: Dinusha Chamikara\nAgency: HuntersLK\nClient: AMW — Associated Motorways Private Limited",
-    ""
-  ],
-  [
-    "corp",
-    "Corporate · Event",
-    "SLIIT Convocation",
-    "assets/covers/sliit.jpg",
-    "vm:1002160764",
-    "Event After-Movie\nClient: SLIIT (Sri Lanka Institute of Information Technology)",
-    ""
-  ],
-  [
-    "corp",
-    "Corporate",
-    "Dolcea Italia — Christmas Market",
-    "assets/covers/dolcea-xmas.jpg",
-    "vm:1207836668",
-    "DOP: Dinusha Chamikara\nClient: Dolcea Italia",
-    ""
-  ]
-];
-
-function thumbUrl(thumb) {
-  if (thumb.startsWith("yt:")) {
-    return `https://i.ytimg.com/vi/${thumb.slice(3)}/hqdefault.jpg`;
+function safeUrl(raw, { allowRelative = true, allowMailto = false, allowTel = false } = {}) {
+  if (typeof raw !== "string") return "";
+  const val = raw.trim();
+  if (!val || /[\x00-\x1f\x7f]/.test(val)) return "";
+  if (allowMailto && /^mailto:[^\s<>]+$/i.test(val)) return val;
+  if (allowTel && /^tel:[+\d().\-\s]+$/i.test(val)) return val;
+  if (allowRelative && (val.startsWith("/assets/") || val.startsWith("assets/")) && !val.includes("..")) {
+    return val;
   }
-  return thumb;
+  try {
+    const parsed = new URL(val);
+    if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+      return parsed.href;
+    }
+  } catch {
+    return "";
+  }
+  return "";
 }
 
-function embedUrl(media) {
-  const [type, id] = media.split(":");
-  if (type === "yt") return `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
-  return `https://player.vimeo.com/video/${id}?autoplay=1&dnt=1&transparent=0`;
+function parseMedia(raw) {
+  if (typeof raw !== "string") return { kind: "invalid" };
+  const val = raw.trim();
+  if (!val) return { kind: "invalid" };
+
+  if (val.startsWith("yt:")) {
+    const id = val.slice(3).trim();
+    if (/^[A-Za-z0-9_-]{6,20}$/.test(id)) {
+      return {
+        kind: "yt",
+        id,
+        embedUrl: `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`,
+        autoThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+      };
+    }
+  }
+
+  if (val.startsWith("vm:")) {
+    const id = val.slice(3).trim();
+    if (/^[0-9]{5,15}$/.test(id)) {
+      return {
+        kind: "vm",
+        id,
+        embedUrl: `https://player.vimeo.com/video/${id}?autoplay=1&dnt=1&transparent=0`
+      };
+    }
+  }
+
+  const cleanUrl = safeUrl(val, { allowRelative: true });
+  if (!cleanUrl) return { kind: "invalid" };
+
+  if (/\.(mp4|webm)(\?|#|$)/i.test(cleanUrl)) {
+    return { kind: "video", videoUrl: cleanUrl };
+  }
+
+  try {
+    const u = new URL(cleanUrl, location.origin);
+    const host = u.hostname.replace(/^www\./, "").toLowerCase();
+
+    if (host === "youtu.be") {
+      const id = u.pathname.split("/").filter(Boolean)[0] || "";
+      if (/^[A-Za-z0-9_-]{6,20}$/.test(id)) {
+        return {
+          kind: "yt",
+          id,
+          embedUrl: `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`,
+          autoThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+        };
+      }
+    }
+
+    if (host === "youtube.com" || host === "m.youtube.com" || host === "youtube-nocookie.com") {
+      const parts = u.pathname.split("/").filter(Boolean);
+      let id = u.searchParams.get("v") || "";
+      if (!id && parts.length >= 2 && ["embed", "shorts", "live", "v"].includes(parts[0])) {
+        id = parts[1];
+      }
+      if (/^[A-Za-z0-9_-]{6,20}$/.test(id)) {
+        return {
+          kind: "yt",
+          id,
+          embedUrl: `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`,
+          autoThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+        };
+      }
+    }
+
+    if (host === "vimeo.com" || host === "player.vimeo.com") {
+      const parts = u.pathname.split("/").filter(Boolean);
+      const idIdx = parts.findIndex(p => /^[0-9]{5,15}$/.test(p));
+      if (idIdx >= 0) {
+        const id = parts[idIdx];
+        const maybeHash = parts[idIdx + 1] && /^[A-Za-z0-9]{6,24}$/.test(parts[idIdx + 1])
+          ? parts[idIdx + 1]
+          : (u.searchParams.get("h") || "");
+        const hParam = /^[A-Za-z0-9]{6,24}$/.test(maybeHash) ? `&h=${maybeHash}` : "";
+        return {
+          kind: "vm",
+          id,
+          embedUrl: `https://player.vimeo.com/video/${id}?autoplay=1&dnt=1&transparent=0${hParam}`
+        };
+      }
+    }
+  } catch {
+    return { kind: "invalid" };
+  }
+
+  return { kind: "invalid" };
 }
 
-// Render uniform 16:9 grid
-const grid = document.getElementById("grid");
+function resolveThumb(thumb, mediaInfo) {
+  const safeThumb = safeUrl(thumb, { allowRelative: true });
+  if (safeThumb) return safeThumb;
+  if (mediaInfo && mediaInfo.autoThumb) return mediaInfo.autoThumb;
+  return "assets/logo-full.png";
+}
+
+function setText(id, value) {
+  const el = byId(id);
+  if (el && typeof value === "string") el.textContent = value;
+}
+
+function appendInlineFormatted(parent, text) {
+  if (typeof text !== "string") return;
+  const pattern = /(\*\*[^*]+\*\*|\*[^*]+\*)/g;
+  let lastIndex = 0;
+  let match;
+  while ((match = pattern.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parent.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+    }
+    const token = match[0];
+    if (token.startsWith("**") && token.endsWith("**")) {
+      const b = document.createElement("b");
+      b.textContent = token.slice(2, -2);
+      parent.appendChild(b);
+    } else {
+      const i = document.createElement("i");
+      i.textContent = token.slice(1, -1);
+      parent.appendChild(i);
+    }
+    lastIndex = pattern.lastIndex;
+  }
+  if (lastIndex < text.length) {
+    parent.appendChild(document.createTextNode(text.slice(lastIndex)));
+  }
+}
+
+// Capture preset partner SVG templates from initial DOM
+const brandPresetTemplates = new Map();
+document.querySelectorAll("#brandsLogos .logo-item[data-preset]").forEach(node => {
+  brandPresetTemplates.set(node.dataset.preset, node.cloneNode(true));
+});
+
+function setHeroVideo(videoUrl, posterUrl) {
+  const videoEl = byId("heroVideo");
+  if (!videoEl) return;
+  const cleanPoster = safeUrl(posterUrl, { allowRelative: true });
+  if (cleanPoster) videoEl.poster = cleanPoster;
+  const cleanVideo = safeUrl(videoUrl, { allowRelative: true });
+  if (!cleanVideo) return;
+  const existing = videoEl.querySelector("source");
+  if (existing && existing.getAttribute("src") === cleanVideo) return;
+  videoEl.textContent = "";
+  const src = document.createElement("source");
+  src.src = cleanVideo;
+  src.type = cleanVideo.toLowerCase().endsWith(".webm") ? "video/webm" : "video/mp4";
+  videoEl.appendChild(src);
+  videoEl.load();
+  const playPromise = videoEl.play();
+  if (playPromise && typeof playPromise.catch === "function") {
+    playPromise.catch(() => {});
+  }
+}
+
+function applySeo(seo) {
+  if (!seo) return;
+  if (seo.title) {
+    document.title = seo.title;
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", seo.title);
+  }
+  if (seo.description) {
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute("content", seo.description);
+  }
+  const ogImgUrl = safeUrl(seo.og_image, { allowRelative: true });
+  if (ogImgUrl) {
+    const ogImg = document.querySelector('meta[property="og:image"]');
+    if (ogImg) ogImg.setAttribute("content", ogImgUrl);
+  }
+}
+
+function applyHeader(header) {
+  if (!header) return;
+  setText("brandName", header.brand_name);
+  setText("navCta", header.cta_label);
+  const logoSrc = safeUrl(header.logo, { allowRelative: true });
+  const logoEl = byId("brandLogo");
+  if (logoEl && logoSrc) logoEl.src = logoSrc;
+}
+
+function applyHero(hero) {
+  if (!hero) return;
+  const videoChoice = (hero.video_url || "").trim() || (hero.video_file || "").trim() || "/assets/hero-bg.mp4";
+  setHeroVideo(videoChoice, hero.poster);
+  setText("heroEyebrow", hero.eyebrow);
+
+  const h1Span = byId("heroTitle");
+  if (h1Span) {
+    h1Span.textContent = "";
+    if (hero.headline_before) {
+      h1Span.appendChild(document.createTextNode(hero.headline_before + " "));
+    }
+    if (hero.headline_highlight) {
+      const em = document.createElement("em");
+      em.textContent = hero.headline_highlight;
+      h1Span.appendChild(em);
+    }
+    if (hero.headline_line2) {
+      h1Span.appendChild(document.createElement("br"));
+      h1Span.appendChild(document.createTextNode(hero.headline_line2));
+    }
+  }
+
+  const subEl = byId("heroSub");
+  if (subEl) {
+    subEl.textContent = "";
+    if (hero.sub_bold) {
+      const b = document.createElement("b");
+      b.textContent = hero.sub_bold;
+      subEl.appendChild(b);
+      subEl.appendChild(document.createTextNode(" "));
+    }
+    if (hero.sub_text) {
+      subEl.appendChild(document.createTextNode(hero.sub_text));
+    }
+  }
+
+  setText("heroCtaPrimary", hero.cta_primary_label);
+  setText("heroCtaSecondary", hero.cta_secondary_label);
+}
+
+function applySocials(socials) {
+  if (!socials) return;
+  ["instagram", "facebook", "tiktok", "youtube"].forEach(key => {
+    const url = safeUrl(socials[key], { allowRelative: false });
+    document.querySelectorAll(`a[data-social="${key}"]`).forEach(link => {
+      if (url) {
+        link.href = url;
+        link.hidden = false;
+      } else {
+        link.hidden = true;
+      }
+    });
+  });
+}
+
+function applyBrands(brands) {
+  if (!brands) return;
+  setText("brandsLabel", brands.label);
+  const wrap = byId("brandsLogos");
+  if (!wrap || !Array.isArray(brands.items)) return;
+
+  wrap.textContent = "";
+  brands.items.forEach(item => {
+    const name = typeof item.name === "string" ? item.name.trim() : "";
+    const customImg = safeUrl(item.logo_image, { allowRelative: true });
+    if (customImg) {
+      const div = document.createElement("div");
+      div.className = "logo-item";
+      if (name) div.title = name;
+      const img = document.createElement("img");
+      img.src = customImg;
+      img.alt = name || "Brand partner";
+      img.loading = "lazy";
+      div.appendChild(img);
+      wrap.appendChild(div);
+      return;
+    }
+
+    if (item.preset && brandPresetTemplates.has(item.preset)) {
+      const clone = brandPresetTemplates.get(item.preset).cloneNode(true);
+      if (name) clone.title = name;
+      wrap.appendChild(clone);
+      return;
+    }
+
+    if (name) {
+      const div = document.createElement("div");
+      div.className = "logo-item";
+      div.title = name;
+      const span = document.createElement("span");
+      span.className = "logo-item-text";
+      span.textContent = name;
+      div.appendChild(span);
+      wrap.appendChild(div);
+    }
+  });
+}
+
+function applyFeatured(featured) {
+  if (!featured) return;
+  setText("reelKicker", featured.kicker);
+  setText("reelBadge", featured.badge);
+  const badgeEl = byId("reelBadge");
+  if (badgeEl) badgeEl.hidden = !featured.badge;
+
+  const reelImg = byId("reelImg");
+  const mediaInfo = parseMedia(featured.media);
+  const posterUrl = resolveThumb(featured.poster, mediaInfo);
+  if (reelImg && posterUrl) {
+    reelImg.src = posterUrl;
+    reelImg.alt = featured.title ? `${featured.title} — Directed by Dinusha Chamikara` : "Featured film";
+  }
+
+  const playText = byId("reelPlayText");
+  if (playText) {
+    playText.textContent = "";
+    if (featured.action_prefix) {
+      playText.appendChild(document.createTextNode(featured.action_prefix + " "));
+    }
+    if (featured.title) {
+      const em = document.createElement("em");
+      em.textContent = featured.title;
+      playText.appendChild(em);
+    }
+    if (featured.year_suffix) {
+      playText.appendChild(document.createTextNode(" " + featured.year_suffix));
+    }
+  }
+
+  const reelBtn = byId("reel");
+  if (reelBtn && featured.title) {
+    reelBtn.setAttribute("aria-label", `Play featured film ${featured.title}`);
+  }
+
+  FEATURED_ITEM = {
+    title: featured.title || "Featured Film",
+    label: featured.label || "Film",
+    media: featured.media || "",
+    credits: featured.credits || ""
+  };
+}
+
+function applyAbout(about) {
+  if (!about) return;
+  setText("aboutKicker", about.kicker);
+  setText("aboutLead", about.lead);
+
+  const bodyEl = byId("aboutBody");
+  if (bodyEl && Array.isArray(about.paragraphs)) {
+    bodyEl.textContent = "";
+    about.paragraphs.forEach(text => {
+      if (typeof text !== "string" || !text.trim()) return;
+      const p = document.createElement("p");
+      appendInlineFormatted(p, text);
+      bodyEl.appendChild(p);
+    });
+  }
+
+  const photoEl = byId("aboutPhoto");
+  const photoUrl = safeUrl(about.photo, { allowRelative: true });
+  if (photoEl && photoUrl) photoEl.src = photoUrl;
+  if (photoEl && about.photo_alt) photoEl.alt = about.photo_alt;
+
+  const numsEl = byId("aboutNums");
+  if (numsEl && Array.isArray(about.stats)) {
+    numsEl.textContent = "";
+    about.stats.forEach(stat => {
+      const box = document.createElement("div");
+      const b = document.createElement("b");
+      b.textContent = stat.value || "";
+      const span = document.createElement("span");
+      span.textContent = stat.label || "";
+      box.appendChild(b);
+      box.appendChild(span);
+      numsEl.appendChild(box);
+    });
+  }
+}
+
+function applyServices(services) {
+  if (!services) return;
+  setText("servicesKicker", services.kicker);
+  setText("servicesHeading", services.heading);
+  const listEl = byId("servicesList");
+  if (!listEl || !Array.isArray(services.items)) return;
+
+  listEl.textContent = "";
+  services.items.forEach(item => {
+    const a = document.createElement("a");
+    a.href = "#book";
+    const h3 = document.createElement("h3");
+    h3.textContent = item.title || "";
+    const p = document.createElement("p");
+    p.textContent = item.description || "";
+    a.appendChild(h3);
+    a.appendChild(p);
+    listEl.appendChild(a);
+  });
+}
+
+function applyBooking(booking) {
+  if (!booking) return;
+  setText("bookKicker", booking.kicker);
+  setText("bookHeading", booking.heading);
+  setText("bookIntro1", booking.intro_1);
+  setText("bookIntro2", booking.intro_2);
+}
+
+function applyContact(contact) {
+  if (!contact) return;
+  setText("contactKicker", contact.kicker);
+  setText("contactHeading", contact.heading);
+  setText("contactIntro", contact.intro);
+  setText("contactLoc", contact.location);
+
+  if (contact.email) {
+    CONFIG.email = contact.email.trim();
+    const emEl = byId("em");
+    if (emEl) {
+      emEl.textContent = CONFIG.email;
+      const mailHref = safeUrl(`mailto:${CONFIG.email}`, { allowRelative: false, allowMailto: true });
+      if (mailHref) emEl.href = mailHref;
+    }
+  }
+
+  if (contact.whatsapp_digits) {
+    CONFIG.whatsapp = String(contact.whatsapp_digits).replace(/\D+/g, "");
+  }
+  if (contact.phone_label) {
+    CONFIG.whatsappLabel = contact.phone_label.trim();
+  }
+
+  const waEl = byId("wa");
+  if (waEl) {
+    waEl.textContent = CONFIG.whatsappLabel;
+    if (CONFIG.whatsapp) waEl.href = `https://wa.me/${CONFIG.whatsapp}`;
+  }
+
+  const clEl = byId("cl");
+  if (clEl) {
+    clEl.textContent = CONFIG.whatsappLabel;
+    const telHref = safeUrl(`tel:+${CONFIG.whatsapp}`, { allowRelative: false, allowTel: true });
+    if (telHref) clEl.href = telHref;
+  }
+}
+
+function applyPortfolioLabels(portfolio) {
+  if (!portfolio) return;
+  setText("workKicker", portfolio.kicker);
+  setText("workHeading", portfolio.heading);
+  portfolioLabels = {
+    film: portfolio.tab_film || "Films",
+    music: portfolio.tab_music || "Music Videos",
+    corp: portfolio.tab_corp || "Corporate"
+  };
+  updateTabCounts();
+}
+
+function applyFooter(footer) {
+  if (!footer) return;
+  setText("footerCopy", footer.copyright);
+}
+
+// Uniform 16:9 Portfolio Grid
+const grid = byId("grid");
+
+function updateTabCounts() {
+  const counts = { film: 0, music: 0, corp: 0 };
+  PROJECTS.forEach(p => {
+    if (counts[p.category] !== undefined) counts[p.category] += 1;
+  });
+  document.querySelectorAll("#tabs button").forEach(btn => {
+    const key = btn.dataset.f;
+    const label = portfolioLabels[key] || key;
+    btn.textContent = `${label} (${counts[key] || 0})`;
+  });
+}
+
 function draw(filter) {
-  const list = PROJECTS.filter(p => p[0] === filter);
-  grid.innerHTML = list.map(p => {
-    const idx = PROJECTS.indexOf(p);
-    return `<button type="button" class="card" data-idx="${idx}">
-      <img src="${thumbUrl(p[3])}" alt="${p[2]}" loading="lazy">
-      <span class="shade" aria-hidden="true"></span>
-      ${p[6] ? `<span class="card-tag">${p[6]}</span>` : ""}
-      <span class="go" aria-hidden="true">↗</span>
-      <span class="card-meta"><small>${p[1]}</small><h3>${p[2]}</h3></span>
-    </button>`;
-  }).join("");
-}
-draw("film");
+  activeFilter = filter;
+  if (!grid) return;
+  grid.textContent = "";
 
-document.getElementById("tabs").addEventListener("click", e => {
+  PROJECTS.forEach((p, idx) => {
+    if (p.category !== filter) return;
+    const mediaInfo = parseMedia(p.media);
+    const thumbSrc = resolveThumb(p.thumb, mediaInfo);
+
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "card";
+    card.dataset.idx = String(idx);
+
+    const img = document.createElement("img");
+    img.src = thumbSrc;
+    img.alt = p.title || "";
+    img.loading = "lazy";
+    card.appendChild(img);
+
+    const shade = document.createElement("span");
+    shade.className = "shade";
+    shade.setAttribute("aria-hidden", "true");
+    card.appendChild(shade);
+
+    if (p.badge) {
+      const tag = document.createElement("span");
+      tag.className = "card-tag";
+      tag.textContent = p.badge;
+      card.appendChild(tag);
+    }
+
+    const go = document.createElement("span");
+    go.className = "go";
+    go.setAttribute("aria-hidden", "true");
+    go.textContent = "↗";
+    card.appendChild(go);
+
+    const meta = document.createElement("span");
+    meta.className = "card-meta";
+    const small = document.createElement("small");
+    small.textContent = p.label || "";
+    const h3 = document.createElement("h3");
+    h3.textContent = p.title || "";
+    meta.appendChild(small);
+    meta.appendChild(h3);
+    card.appendChild(meta);
+
+    grid.appendChild(card);
+  });
+}
+
+byId("tabs").addEventListener("click", e => {
   const btn = e.target.closest("button");
   if (!btn) return;
   document.querySelectorAll("#tabs button").forEach(b => {
@@ -334,41 +562,72 @@ document.getElementById("tabs").addEventListener("click", e => {
   draw(btn.dataset.f);
 });
 
-// Modal (self-contained, zero external portfolio links)
-const overlay = document.getElementById("overlay");
-const ovFrame = document.getElementById("ovFrame");
-const ovTitle = document.getElementById("ovTitle");
-const ovSub = document.getElementById("ovSub");
-const ovDesc = document.getElementById("ovDesc");
+// Modal (self-contained, zero unsafe innerHTML)
+const overlay = byId("overlay");
+const ovFrame = byId("ovFrame");
+const ovTitle = byId("ovTitle");
+const ovSub = byId("ovSub");
+const ovDesc = byId("ovDesc");
 
 function renderCredits(raw) {
+  ovDesc.textContent = "";
+  if (typeof raw !== "string" || !raw.trim()) return;
   const parts = raw
     .split(/\n|·/)
     .map(s => s.trim())
     .filter(Boolean);
-  return parts.map(item => {
+
+  parts.forEach(item => {
+    const box = document.createElement("div");
+    box.className = "ov-credit-item";
+    const small = document.createElement("small");
+    const span = document.createElement("span");
     const colon = item.indexOf(":");
     if (colon > 0) {
-      const role = item.slice(0, colon).trim();
-      const val = item.slice(colon + 1).trim();
-      return `<div class="ov-credit-item"><small>${role}</small><span>${val}</span></div>`;
+      small.textContent = item.slice(0, colon).trim();
+      span.textContent = item.slice(colon + 1).trim();
+    } else {
+      small.textContent = "Credit";
+      span.textContent = item;
     }
-    return `<div class="ov-credit-item"><small>Credit</small><span>${item}</span></div>`;
-  }).join("");
+    box.appendChild(small);
+    box.appendChild(span);
+    ovDesc.appendChild(box);
+  });
 }
 
-function openModal(p) {
-  ovTitle.textContent = p[2];
-  ovSub.textContent = p[1];
-  ovDesc.innerHTML = renderCredits(p[5]);
-  ovFrame.innerHTML = `<iframe src="${embedUrl(p[4])}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${p[2]}"></iframe>`;
+function openModal(item) {
+  if (!item) return;
+  ovTitle.textContent = item.title || "";
+  ovSub.textContent = item.label || "";
+  renderCredits(item.credits || "");
+  ovFrame.textContent = "";
+
+  const mediaInfo = parseMedia(item.media);
+  if (mediaInfo.kind === "yt" || mediaInfo.kind === "vm") {
+    const iframe = document.createElement("iframe");
+    iframe.src = mediaInfo.embedUrl;
+    iframe.setAttribute("allow", "autoplay; fullscreen; picture-in-picture");
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    iframe.title = item.title || "Project video";
+    ovFrame.appendChild(iframe);
+  } else if (mediaInfo.kind === "video") {
+    const video = document.createElement("video");
+    video.src = mediaInfo.videoUrl;
+    video.controls = true;
+    video.autoplay = true;
+    video.playsInline = true;
+    ovFrame.appendChild(video);
+  }
+
   overlay.hidden = false;
   document.body.style.overflow = "hidden";
 }
 
 function closeModal() {
   overlay.hidden = true;
-  ovFrame.innerHTML = "";
+  ovFrame.textContent = "";
   document.body.style.overflow = "";
 }
 
@@ -377,10 +636,70 @@ grid.addEventListener("click", e => {
   if (!card) return;
   openModal(PROJECTS[Number(card.dataset.idx)]);
 });
-document.getElementById("reel").addEventListener("click", () => openModal(PROJECTS[0]));
-document.getElementById("ovClose").addEventListener("click", closeModal);
+byId("reel").addEventListener("click", () => openModal(FEATURED_ITEM));
+byId("ovClose").addEventListener("click", closeModal);
 overlay.addEventListener("click", e => { if (e.target === overlay) closeModal(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !overlay.hidden) closeModal(); });
+
+// Hydrate site content and projects
+async function hydrateSite() {
+  try {
+    const [siteRes, projectsRes] = await Promise.all([
+      fetch("data/site.json", { cache: "no-cache" }),
+      fetch("data/projects.json", { cache: "no-cache" })
+    ]);
+
+    if (siteRes.ok) {
+      const site = await siteRes.json();
+      applySeo(site.seo);
+      applyHeader(site.header);
+      applyHero(site.hero);
+      applySocials(site.socials);
+      applyBrands(site.brands);
+      applyFeatured(site.featured);
+      applyAbout(site.about);
+      applyServices(site.services);
+      applyBooking(site.booking);
+      applyContact(site.contact);
+      applyPortfolioLabels(site.portfolio);
+      applyFooter(site.footer);
+    } else {
+      setHeroVideo("/assets/hero-bg.mp4");
+    }
+
+    if (projectsRes.ok) {
+      const data = await projectsRes.json();
+      const rawList = Array.isArray(data.projects) ? data.projects : [];
+      PROJECTS = rawList.filter(p => p && p.published !== false);
+      updateTabCounts();
+      draw(activeFilter);
+    }
+  } catch {
+    setHeroVideo("/assets/hero-bg.mp4");
+  } finally {
+    document.documentElement.classList.remove("hydrating");
+    if (/^#[A-Za-z][\w-]*$/.test(location.hash)) {
+      const target = document.querySelector(location.hash);
+      if (target) {
+        document.documentElement.style.scrollBehavior = "auto";
+        target.scrollIntoView({ block: "start" });
+        document.documentElement.style.scrollBehavior = "";
+      }
+    }
+    revealVisibleOrAbove();
+  }
+}
+
+function revealVisibleOrAbove() {
+  const vh = window.innerHeight || document.documentElement.clientHeight;
+  document.querySelectorAll(".reveal:not(.in)").forEach(el => {
+    const r = el.getBoundingClientRect();
+    if (r.top <= vh + 40) {
+      el.classList.add("in");
+      io.unobserve(el);
+    }
+  });
+}
 
 // Scroll reveal
 const io = new IntersectionObserver(entries => {
@@ -390,16 +709,21 @@ const io = new IntersectionObserver(entries => {
       io.unobserve(en.target);
     }
   });
-}, { threshold: 0.12 });
+}, { threshold: 0.02 });
 document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
+window.addEventListener("hashchange", () => requestAnimationFrame(revealVisibleOrAbove));
+
+hydrateSite();
+
 // Navbar scroll state + Parallax: Hero video + glow + BTS portrait
-const topbar = document.getElementById("topbar");
+const topbar = byId("topbar");
 const heroVideoWrap = document.querySelector(".hero-video-wrap");
 const glow = document.querySelector(".hero-glow");
 const abPhoto = document.querySelector(".parallax-img");
 function onScroll() {
   const y = window.scrollY;
+  revealVisibleOrAbove();
   if (topbar) topbar.classList.toggle("scrolled", y > 40);
   if (heroVideoWrap && y < 1100) {
     heroVideoWrap.style.transform = `translate3d(0, ${y * 0.22}px, 0)`;
@@ -419,7 +743,7 @@ window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
 // Custom cursor
-const cursor = document.getElementById("cursor");
+const cursor = byId("cursor");
 if (cursor && matchMedia("(hover:hover) and (pointer:fine)").matches) {
   window.addEventListener("mousemove", e => {
     cursor.classList.add("on");
@@ -433,10 +757,10 @@ if (cursor && matchMedia("(hover:hover) and (pointer:fine)").matches) {
 }
 
 // Booking form (Netlify Forms + Email + WhatsApp)
-const bookingForm = document.getElementById("f");
-const msgEl = document.getElementById("msg");
+const bookingForm = byId("f");
+const msgEl = byId("msg");
 function bodyText() {
-  const g = id => document.getElementById(id).value.trim();
+  const g = id => byId(id).value.trim();
   return `Hi Dinusha, I’d like to enquire about a project.\n\nName: ${g("n")}\nEmail: ${g("e")}\nType: ${g("t")}\nDate: ${g("d") || "flexible"}\nBudget: ${g("b") || "not set"}\n\n${g("m")}`;
 }
 function validForm() {
@@ -460,12 +784,12 @@ bookingForm.addEventListener("submit", async e => {
     msgEl.textContent = "Saved locally — you can also send directly via WhatsApp or Email.";
   }
 });
-document.getElementById("sE").onclick = () => {
+byId("sE").onclick = () => {
   if (!validForm()) return;
-  location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Project enquiry: " + document.getElementById("t").value)}&body=${encodeURIComponent(bodyText())}`;
+  location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Project enquiry: " + byId("t").value)}&body=${encodeURIComponent(bodyText())}`;
   msgEl.textContent = "Opening your email app…";
 };
-document.getElementById("sW").onclick = () => {
+byId("sW").onclick = () => {
   if (!validForm()) return;
   window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(bodyText())}`, "_blank");
   msgEl.textContent = "Opening WhatsApp…";
