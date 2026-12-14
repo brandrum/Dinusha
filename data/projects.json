@@ -5,310 +5,671 @@
       "category": "film",
       "label": "Film · 2023",
       "media": "https://youtu.be/ibuRbjv6IG8",
-      "thumb": "",
+      "thumb": "/assets/covers/apteral.webp",
       "badge": "Featured",
       "credits": "Director: Dinusha Chamikara\nCast: Keshan Shashindra, Dharmapriya Dias, Ranga Herath, Awanthi Aponsu\nProducer: Thilanka Fernando · AD: Sahan Dahanayake\nMusic: Ryo Hera · PM: Sawindi Mapalagama",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/apteral/01.webp",
+        "/assets/projects/apteral/02.webp",
+        "/assets/projects/apteral/03.webp",
+        "/assets/projects/apteral/04.webp",
+        "/assets/projects/apteral/05.webp",
+        "/assets/projects/apteral/06.webp",
+        "/assets/projects/apteral/07.webp",
+        "/assets/projects/apteral/08.webp",
+        "/assets/projects/apteral/09.webp",
+        "/assets/projects/apteral/10.webp"
+      ]
     },
     {
       "title": "A Stranger’s Rhythm",
       "category": "film",
       "label": "Film · 2024",
       "media": "https://vimeo.com/1207798341",
-      "thumb": "/assets/covers/strangers-rhythm.jpg",
+      "thumb": "/assets/covers/strangers-rhythm.webp",
       "badge": "",
       "credits": "Director: Jazmine Zain\nDOP & Editor: Dinusha Chamikara\nAssistant Camera: Sahan Dahanayake\nCast: Jagath Chamila",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/strangers-rhythm/01.webp",
+        "/assets/projects/strangers-rhythm/02.webp",
+        "/assets/projects/strangers-rhythm/03.webp",
+        "/assets/projects/strangers-rhythm/04.webp",
+        "/assets/projects/strangers-rhythm/05.webp",
+        "/assets/projects/strangers-rhythm/06.webp",
+        "/assets/projects/strangers-rhythm/07.webp",
+        "/assets/projects/strangers-rhythm/08.webp",
+        "/assets/projects/strangers-rhythm/09.webp"
+      ]
     },
     {
       "title": "Agonal",
       "category": "film",
       "label": "Film · 2024",
       "media": "https://vimeo.com/1207794057",
-      "thumb": "/assets/covers/agonal.jpg",
+      "thumb": "/assets/covers/agonal.webp",
       "badge": "",
       "credits": "Director: Sumudu Chathuranga\nDOP & Editor: Dinusha Chamikara\nAssistant Camera: Sahan Dahanayake\nCast: Niwarthana Dewage",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/agonal/01.webp",
+        "/assets/projects/agonal/02.webp",
+        "/assets/projects/agonal/03.webp",
+        "/assets/projects/agonal/04.webp",
+        "/assets/projects/agonal/05.webp",
+        "/assets/projects/agonal/06.webp",
+        "/assets/projects/agonal/07.webp"
+      ]
     },
     {
       "title": "Nubata Adarei",
       "category": "film",
       "label": "Film · 2026",
       "media": "https://youtu.be/CFsZzialg8g",
-      "thumb": "",
+      "thumb": "/assets/covers/nubata-adarei-2026.webp",
       "badge": "New",
       "credits": "Written, Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Melody: Ushain Nirodh · Music Producer: Ashan Gallage\nAC: Lakshan Perera · Gaffer: Sanjeewa Nishshanka · Pathi Camera Rentals",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/nubata-adarei-2026/01.webp",
+        "/assets/projects/nubata-adarei-2026/02.webp",
+        "/assets/projects/nubata-adarei-2026/03.webp",
+        "/assets/projects/nubata-adarei-2026/04.webp",
+        "/assets/projects/nubata-adarei-2026/05.webp",
+        "/assets/projects/nubata-adarei-2026/06.webp",
+        "/assets/projects/nubata-adarei-2026/07.webp",
+        "/assets/projects/nubata-adarei-2026/08.webp",
+        "/assets/projects/nubata-adarei-2026/09.webp",
+        "/assets/projects/nubata-adarei-2026/10.webp",
+        "/assets/projects/nubata-adarei-2026/11.webp",
+        "/assets/projects/nubata-adarei-2026/12.webp"
+      ]
     },
     {
       "title": "Beauty With a Purpose — Prathibha Liyanaarachchi",
       "category": "film",
       "label": "Film",
       "media": "https://youtu.be/NjWjqmWgSj8",
-      "thumb": "",
+      "thumb": "/assets/covers/beauty-with-a-purpose.webp",
       "badge": "",
       "credits": "Director, Editor & Colorist: Dinusha Chamikara\nDOP: Nilanga Pathirana · AC: Lakshan Perera\nKey Grip: Chamindu Lakshan · Additional Shots: Shan Priyanga",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/beauty-with-a-purpose/01.webp",
+        "/assets/projects/beauty-with-a-purpose/02.webp",
+        "/assets/projects/beauty-with-a-purpose/03.webp",
+        "/assets/projects/beauty-with-a-purpose/04.webp",
+        "/assets/projects/beauty-with-a-purpose/05.webp",
+        "/assets/projects/beauty-with-a-purpose/06.webp",
+        "/assets/projects/beauty-with-a-purpose/07.webp",
+        "/assets/projects/beauty-with-a-purpose/08.webp",
+        "/assets/projects/beauty-with-a-purpose/09.webp",
+        "/assets/projects/beauty-with-a-purpose/10.webp",
+        "/assets/projects/beauty-with-a-purpose/11.webp",
+        "/assets/projects/beauty-with-a-purpose/12.webp",
+        "/assets/projects/beauty-with-a-purpose/13.webp",
+        "/assets/projects/beauty-with-a-purpose/14.webp",
+        "/assets/projects/beauty-with-a-purpose/15.webp",
+        "/assets/projects/beauty-with-a-purpose/16.webp",
+        "/assets/projects/beauty-with-a-purpose/17.webp"
+      ]
     },
     {
       "title": "Myoshinji Temple, Japan",
       "category": "film",
       "label": "Documentary",
       "media": "https://youtu.be/tJnScOmyPas",
-      "thumb": "",
+      "thumb": "/assets/covers/myoshinji-temple.webp",
       "badge": "",
       "credits": "DOP & Editor: Dinusha Chamikara\nProduction: Daibyakurenji Production\nCoordination: Kanko Seiken & Arima Seiho · AD: Dileepa Ryojun",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/myoshinji-temple/01.webp",
+        "/assets/projects/myoshinji-temple/02.webp",
+        "/assets/projects/myoshinji-temple/03.webp",
+        "/assets/projects/myoshinji-temple/04.webp",
+        "/assets/projects/myoshinji-temple/05.webp",
+        "/assets/projects/myoshinji-temple/06.webp",
+        "/assets/projects/myoshinji-temple/07.webp",
+        "/assets/projects/myoshinji-temple/08.webp",
+        "/assets/projects/myoshinji-temple/09.webp",
+        "/assets/projects/myoshinji-temple/10.webp",
+        "/assets/projects/myoshinji-temple/11.webp",
+        "/assets/projects/myoshinji-temple/12.webp",
+        "/assets/projects/myoshinji-temple/13.webp",
+        "/assets/projects/myoshinji-temple/14.webp",
+        "/assets/projects/myoshinji-temple/15.webp"
+      ]
     },
     {
       "title": "The White Lotus",
       "category": "film",
       "label": "Short Film",
       "media": "https://youtu.be/rWFgU_1zFbY",
-      "thumb": "",
+      "thumb": "/assets/covers/the-white-lotus.webp",
       "badge": "",
       "credits": "Written & Directed (with Ryo Hera), DOP, Editor & Colorist: Dinusha Chamikara\nCast: Ranga Herath & Dileepa Ryojun\nAC: Sahan Dahanayake · Logistics: Dasun Anjula",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/the-white-lotus/01.webp",
+        "/assets/projects/the-white-lotus/02.webp",
+        "/assets/projects/the-white-lotus/03.webp",
+        "/assets/projects/the-white-lotus/04.webp",
+        "/assets/projects/the-white-lotus/05.webp",
+        "/assets/projects/the-white-lotus/06.webp",
+        "/assets/projects/the-white-lotus/07.webp",
+        "/assets/projects/the-white-lotus/08.webp",
+        "/assets/projects/the-white-lotus/09.webp",
+        "/assets/projects/the-white-lotus/10.webp",
+        "/assets/projects/the-white-lotus/11.webp"
+      ]
     },
     {
       "title": "Ra Sande — Seven Wings",
       "category": "music",
       "label": "Music Video · Latest",
       "media": "https://youtu.be/Cd-wF_sPrDU",
-      "thumb": "",
+      "thumb": "/assets/covers/ra-sande.webp",
       "badge": "Latest",
       "credits": "Directed & Edited by Dinusha Chamikara\nBand: Seven Wings · Artists: Lavan Abhishek & Shanaka Udeesha",
-      "published": true
+      "published": true,
+      "gallery": []
     },
     {
       "title": "Numbamai Sondure",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/DA7wh7ZKpqk",
-      "thumb": "",
+      "thumb": "/assets/covers/numbamai-sondure.webp",
       "badge": "",
       "credits": "Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtiste, Lyrics & Melody: Sandaru Piyumangana · Music/Mix/Master: Amith Guru\nGuitars: Prakash Ranasinghe · Flutes: Wayanaka Perera · Art Director: Rangajith Abeysuriya",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/numbamai-sondure/01.webp",
+        "/assets/projects/numbamai-sondure/02.webp",
+        "/assets/projects/numbamai-sondure/03.webp",
+        "/assets/projects/numbamai-sondure/04.webp",
+        "/assets/projects/numbamai-sondure/05.webp",
+        "/assets/projects/numbamai-sondure/06.webp",
+        "/assets/projects/numbamai-sondure/07.webp",
+        "/assets/projects/numbamai-sondure/08.webp",
+        "/assets/projects/numbamai-sondure/09.webp",
+        "/assets/projects/numbamai-sondure/10.webp",
+        "/assets/projects/numbamai-sondure/11.webp",
+        "/assets/projects/numbamai-sondure/12.webp",
+        "/assets/projects/numbamai-sondure/13.webp",
+        "/assets/projects/numbamai-sondure/14.webp",
+        "/assets/projects/numbamai-sondure/15.webp",
+        "/assets/projects/numbamai-sondure/16.webp"
+      ]
     },
     {
       "title": "Paaduwe — Madhuka Wijesinghe",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/ThzmXmylZAA",
-      "thumb": "",
+      "thumb": "/assets/covers/paaduwe.webp",
       "badge": "",
       "credits": "Written & Directed, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Music: Madhuka Wijesinghe · Mastered: RapZilla - LKM\nDOP: Nilanga Pathirana · AC: Lakshan Perera · Pathi Camera Rentals",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/paaduwe/01.webp",
+        "/assets/projects/paaduwe/02.webp",
+        "/assets/projects/paaduwe/03.webp",
+        "/assets/projects/paaduwe/04.webp",
+        "/assets/projects/paaduwe/05.webp",
+        "/assets/projects/paaduwe/06.webp",
+        "/assets/projects/paaduwe/07.webp",
+        "/assets/projects/paaduwe/08.webp"
+      ]
     },
     {
       "title": "Api Aye Hamuwela — Uvindu Ayshcharya Ft. @DILUBeats",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/2yGMZAgqrVM",
-      "thumb": "",
+      "thumb": "/assets/covers/api-aye-hamuwela.webp",
       "badge": "",
       "credits": "DOP: Dinusha Chamikara · Director: Nethsara Muthugala\nStarring: Uvindu Ayshcharya, Suhandi Wosadi · Production: Cinequest Studio\nADs: Ruvindu Niroda, Krishantha Sandaruwan · Gaffer: Sithmina Gunathilaka",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/api-aye-hamuwela/01.webp",
+        "/assets/projects/api-aye-hamuwela/02.webp",
+        "/assets/projects/api-aye-hamuwela/03.webp",
+        "/assets/projects/api-aye-hamuwela/04.webp",
+        "/assets/projects/api-aye-hamuwela/05.webp",
+        "/assets/projects/api-aye-hamuwela/06.webp",
+        "/assets/projects/api-aye-hamuwela/07.webp",
+        "/assets/projects/api-aye-hamuwela/08.webp",
+        "/assets/projects/api-aye-hamuwela/09.webp",
+        "/assets/projects/api-aye-hamuwela/10.webp",
+        "/assets/projects/api-aye-hamuwela/11.webp",
+        "/assets/projects/api-aye-hamuwela/12.webp"
+      ]
     },
     {
       "title": "Balaporoththuwak | SIMPSON'S",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/dvqLkAhgti4",
-      "thumb": "",
+      "thumb": "/assets/covers/balaporoththuwak.webp",
       "badge": "",
       "credits": "Screenplay, Direction, DOP, Editor & Colorist: Dinusha Chamikara\nVocals/Lyrics: @ryohera · Music Producer/Mix/Master: @LeeOnline\nProducers: @MahesriYoga, Rasangi Rathnayake · Gaffer: Sithmina Gunathilake",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/balaporoththuwak/01.webp",
+        "/assets/projects/balaporoththuwak/02.webp",
+        "/assets/projects/balaporoththuwak/03.webp",
+        "/assets/projects/balaporoththuwak/04.webp",
+        "/assets/projects/balaporoththuwak/05.webp",
+        "/assets/projects/balaporoththuwak/06.webp",
+        "/assets/projects/balaporoththuwak/07.webp",
+        "/assets/projects/balaporoththuwak/08.webp",
+        "/assets/projects/balaporoththuwak/09.webp",
+        "/assets/projects/balaporoththuwak/10.webp",
+        "/assets/projects/balaporoththuwak/11.webp",
+        "/assets/projects/balaporoththuwak/12.webp",
+        "/assets/projects/balaporoththuwak/13.webp",
+        "/assets/projects/balaporoththuwak/14.webp"
+      ]
     },
     {
       "title": "Nubata Adarei — Ushain Nirodh",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/TXp4ybC4DYs",
-      "thumb": "",
+      "thumb": "/assets/covers/nubata-adarei-mv.webp",
       "badge": "",
       "credits": "Written, Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist, Lyrics & Melody: Ushain Nirodh · Music Producer: Ashan Gallage\nAC: Lakshan Perera · Gaffer: Sanjeewa Nishshanka",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/nubata-adarei-mv/01.webp",
+        "/assets/projects/nubata-adarei-mv/02.webp",
+        "/assets/projects/nubata-adarei-mv/03.webp",
+        "/assets/projects/nubata-adarei-mv/04.webp",
+        "/assets/projects/nubata-adarei-mv/05.webp",
+        "/assets/projects/nubata-adarei-mv/06.webp",
+        "/assets/projects/nubata-adarei-mv/07.webp",
+        "/assets/projects/nubata-adarei-mv/08.webp",
+        "/assets/projects/nubata-adarei-mv/09.webp",
+        "/assets/projects/nubata-adarei-mv/10.webp",
+        "/assets/projects/nubata-adarei-mv/11.webp",
+        "/assets/projects/nubata-adarei-mv/12.webp",
+        "/assets/projects/nubata-adarei-mv/13.webp",
+        "/assets/projects/nubata-adarei-mv/14.webp",
+        "/assets/projects/nubata-adarei-mv/15.webp"
+      ]
     },
     {
       "title": "Heena Potha — Ramidu",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/67Ej-RC_Qs4",
-      "thumb": "",
+      "thumb": "/assets/covers/heena-potha.webp",
       "badge": "",
       "credits": "DOP: Dinusha Chamikara · A Film by Nethsara Muthugala\nStarring: Ramidu Yashmintha, Wageesha Salgado, Ruvindu Nirodha, Kusal Subasingha\nProduction: Cinequest Studio · AC: Lakshan Perera",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/heena-potha/01.webp",
+        "/assets/projects/heena-potha/02.webp",
+        "/assets/projects/heena-potha/03.webp",
+        "/assets/projects/heena-potha/04.webp",
+        "/assets/projects/heena-potha/05.webp",
+        "/assets/projects/heena-potha/06.webp",
+        "/assets/projects/heena-potha/07.webp",
+        "/assets/projects/heena-potha/08.webp",
+        "/assets/projects/heena-potha/09.webp",
+        "/assets/projects/heena-potha/10.webp"
+      ]
     },
     {
       "title": "Eka Mohothak — Ushain x Ushith",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/LSCx8JJEuVQ",
-      "thumb": "",
+      "thumb": "/assets/covers/eka-mohothak.webp",
       "badge": "",
       "credits": "Directed, DOP, Editor & Colorist: Dinusha Chamikara\nArtist: Ushain Nirodh · Rap: Ushith Nishankaarachchi\nProduced: Diluk Vishmika [ND studio] · AC: Lakshan Perera",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/eka-mohothak/01.webp",
+        "/assets/projects/eka-mohothak/02.webp",
+        "/assets/projects/eka-mohothak/03.webp",
+        "/assets/projects/eka-mohothak/04.webp",
+        "/assets/projects/eka-mohothak/05.webp",
+        "/assets/projects/eka-mohothak/06.webp",
+        "/assets/projects/eka-mohothak/07.webp",
+        "/assets/projects/eka-mohothak/08.webp",
+        "/assets/projects/eka-mohothak/09.webp",
+        "/assets/projects/eka-mohothak/10.webp",
+        "/assets/projects/eka-mohothak/11.webp",
+        "/assets/projects/eka-mohothak/12.webp"
+      ]
     },
     {
       "title": "Sanda Kathawak — Lavan Abhishek",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/rxXQzMRBMIU",
-      "thumb": "",
+      "thumb": "/assets/covers/sanda-kathawak.webp",
       "badge": "",
       "credits": "Director, Script & Cinematography: Dinusha Chamikara\nArtist: @LavanAbhishek · Music: @nimeshkulasinghe · Lyrics: Kusala Vidanapatirana\nStarring: Geethma Bandara · PM: Chamod Fernando",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/sanda-kathawak/01.webp",
+        "/assets/projects/sanda-kathawak/02.webp",
+        "/assets/projects/sanda-kathawak/03.webp",
+        "/assets/projects/sanda-kathawak/04.webp",
+        "/assets/projects/sanda-kathawak/05.webp",
+        "/assets/projects/sanda-kathawak/06.webp",
+        "/assets/projects/sanda-kathawak/07.webp"
+      ]
     },
     {
       "title": "Kelwiz — Denuwan",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/V0Sfr9bNS0o",
-      "thumb": "",
+      "thumb": "/assets/covers/kelwiz-denuwan.webp",
       "badge": "",
       "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: Kelwiz · Written by: Kavindu Mathnagaweera\nDirected by: Ryo Hera",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/kelwiz-denuwan/01.webp",
+        "/assets/projects/kelwiz-denuwan/02.webp",
+        "/assets/projects/kelwiz-denuwan/03.webp",
+        "/assets/projects/kelwiz-denuwan/04.webp",
+        "/assets/projects/kelwiz-denuwan/05.webp",
+        "/assets/projects/kelwiz-denuwan/06.webp",
+        "/assets/projects/kelwiz-denuwan/07.webp"
+      ]
     },
     {
       "title": "Ganata Hadila — RapZilla-LKM",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/fFNfjAsu2ps",
-      "thumb": "",
+      "thumb": "/assets/covers/ganata-hadila.webp",
       "badge": "",
       "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nMusic/Melody/Mix & Master: RapZilla-LKM · Lyrics: Dinesh Saranga\nDirector: RyoHera · Producer: Thilanka Fernando",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/ganata-hadila/01.webp",
+        "/assets/projects/ganata-hadila/02.webp",
+        "/assets/projects/ganata-hadila/03.webp",
+        "/assets/projects/ganata-hadila/04.webp",
+        "/assets/projects/ganata-hadila/05.webp"
+      ]
     },
     {
       "title": "Popcorn — Azim Ousman x Dilo x OOSeven",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/8kEACdMpUI4",
-      "thumb": "",
+      "thumb": "/assets/covers/popcorn.webp",
       "badge": "",
       "credits": "DOP, Colorist & Editor: Dinusha Chamikara\nDirector: Ryo Hera · Producer: Thilanka Fernando · Production House: Wize TV\nCast: Azim Ousman, Dilochana Perera, Jayan Madhushri, Ranga Herath, Tharindu Sanjaya",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/popcorn/01.webp",
+        "/assets/projects/popcorn/02.webp",
+        "/assets/projects/popcorn/03.webp",
+        "/assets/projects/popcorn/04.webp",
+        "/assets/projects/popcorn/05.webp",
+        "/assets/projects/popcorn/06.webp",
+        "/assets/projects/popcorn/07.webp"
+      ]
     },
     {
       "title": "Giridevi — RapZilla-LKM & MasterD",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/PUDCXQ77ELU",
-      "thumb": "",
+      "thumb": "/assets/covers/giridevi.webp",
       "badge": "",
       "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: RapZilla-LKM & MasterD · Music: Akira Da Rapwolf\nDirector: Ryo Hera · Lyrics: Ranga Rathnayake, Dinesh Saranga, Daham Kuruppu",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/giridevi/01.webp",
+        "/assets/projects/giridevi/02.webp",
+        "/assets/projects/giridevi/03.webp",
+        "/assets/projects/giridevi/04.webp",
+        "/assets/projects/giridevi/05.webp",
+        "/assets/projects/giridevi/06.webp",
+        "/assets/projects/giridevi/07.webp",
+        "/assets/projects/giridevi/08.webp"
+      ]
     },
     {
       "title": "Ape Thaale — Azim Ousman, DKM, Kelwiz & NST",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/P4lLHhdLtZI",
-      "thumb": "",
+      "thumb": "/assets/covers/kelwiz-denuwan.webp",
       "badge": "",
       "credits": "DOP, Colorist & Editor: Dinusha Chamikara\nMusic/Mix/Master: Azim Ousman · Director: Ryo Hera\nVFX: Asanka Fernando · Producer: Thilanka Fernando · Production House: Wize TV",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/kelwiz-denuwan/01.webp",
+        "/assets/projects/kelwiz-denuwan/02.webp",
+        "/assets/projects/kelwiz-denuwan/03.webp",
+        "/assets/projects/kelwiz-denuwan/04.webp",
+        "/assets/projects/kelwiz-denuwan/05.webp",
+        "/assets/projects/kelwiz-denuwan/06.webp",
+        "/assets/projects/kelwiz-denuwan/07.webp"
+      ]
     },
     {
       "title": "Jodu Dama — RapZilla-LKM x Anjali Rajkumar",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/m8wumLpo6LE",
-      "thumb": "",
+      "thumb": "/assets/covers/jodu-dama.webp",
       "badge": "",
       "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nPerformed by: RapZilla-LKM & Anjali Kumar · Lyrics: Dinesh Saranga\nDirector: Ryo Hera-LKM · Producer: Thilanka Fernando",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/jodu-dama/01.webp",
+        "/assets/projects/jodu-dama/02.webp",
+        "/assets/projects/jodu-dama/03.webp",
+        "/assets/projects/jodu-dama/04.webp",
+        "/assets/projects/jodu-dama/05.webp",
+        "/assets/projects/jodu-dama/06.webp",
+        "/assets/projects/jodu-dama/07.webp"
+      ]
     },
     {
       "title": "Обійми",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/ncYqTwakgqg",
-      "thumb": "",
+      "thumb": "/assets/covers/obiimi.webp",
       "badge": "",
       "credits": "Dinusha Chamikara Films Production",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/obiimi/01.webp",
+        "/assets/projects/obiimi/02.webp",
+        "/assets/projects/obiimi/03.webp",
+        "/assets/projects/obiimi/04.webp",
+        "/assets/projects/obiimi/05.webp",
+        "/assets/projects/obiimi/06.webp",
+        "/assets/projects/obiimi/07.webp"
+      ]
     },
     {
       "title": "Arumosum — Hera",
       "category": "music",
       "label": "Music Video",
       "media": "https://youtu.be/UPTD_0Q--5g",
-      "thumb": "",
+      "thumb": "/assets/covers/arumosum.webp",
       "badge": "",
       "credits": "Dinusha Chamikara Films Production",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/arumosum/01.webp",
+        "/assets/projects/arumosum/02.webp",
+        "/assets/projects/arumosum/03.webp",
+        "/assets/projects/arumosum/04.webp",
+        "/assets/projects/arumosum/05.webp",
+        "/assets/projects/arumosum/06.webp"
+      ]
     },
     {
       "title": "Tradin Organic",
       "category": "corp",
       "label": "Corporate Commercial",
       "media": "https://vimeo.com/1207856578",
-      "thumb": "/assets/covers/tradin-organic.jpg",
+      "thumb": "/assets/covers/tradin-organic.webp",
       "badge": "Brand Film",
       "credits": "DOP, Editor & Colorist: Dinusha Chamikara\nAgency: HuntersLK\nClient: Tradin Organic Agriculture",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/tradin-organic/01.webp",
+        "/assets/projects/tradin-organic/02.webp",
+        "/assets/projects/tradin-organic/03.webp",
+        "/assets/projects/tradin-organic/04.webp",
+        "/assets/projects/tradin-organic/05.webp",
+        "/assets/projects/tradin-organic/06.webp",
+        "/assets/projects/tradin-organic/07.webp",
+        "/assets/projects/tradin-organic/08.webp",
+        "/assets/projects/tradin-organic/09.webp",
+        "/assets/projects/tradin-organic/10.webp",
+        "/assets/projects/tradin-organic/11.webp",
+        "/assets/projects/tradin-organic/12.webp",
+        "/assets/projects/tradin-organic/13.webp",
+        "/assets/projects/tradin-organic/14.webp",
+        "/assets/projects/tradin-organic/15.webp"
+      ]
     },
     {
       "title": "Dolcea Italia — Women’s Day",
       "category": "corp",
       "label": "Corporate",
       "media": "https://vimeo.com/1207841068",
-      "thumb": "/assets/covers/dolcea-womens.jpg",
+      "thumb": "/assets/covers/dolcea-womens.webp",
       "badge": "",
       "credits": "Directed by & DOP: Dinusha Chamikara\nAgency: Pixel\nClient: Dolcea Italia",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/dolcea-womens/01.webp",
+        "/assets/projects/dolcea-womens/02.webp",
+        "/assets/projects/dolcea-womens/03.webp",
+        "/assets/projects/dolcea-womens/04.webp",
+        "/assets/projects/dolcea-womens/05.webp",
+        "/assets/projects/dolcea-womens/06.webp",
+        "/assets/projects/dolcea-womens/07.webp",
+        "/assets/projects/dolcea-womens/08.webp"
+      ]
     },
     {
       "title": "Goodfolks Promo",
       "category": "corp",
       "label": "Corporate",
       "media": "https://vimeo.com/1207818124",
-      "thumb": "/assets/covers/goodfolks.jpg",
+      "thumb": "/assets/covers/goodfolks.webp",
       "badge": "",
       "credits": "Directed by, DOP, Editor & Colorist: Dinusha Chamikara\nClient: Goodfolks Private Limited",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/goodfolks/01.webp",
+        "/assets/projects/goodfolks/02.webp",
+        "/assets/projects/goodfolks/03.webp",
+        "/assets/projects/goodfolks/04.webp",
+        "/assets/projects/goodfolks/05.webp",
+        "/assets/projects/goodfolks/06.webp",
+        "/assets/projects/goodfolks/07.webp",
+        "/assets/projects/goodfolks/08.webp",
+        "/assets/projects/goodfolks/09.webp",
+        "/assets/projects/goodfolks/10.webp"
+      ]
     },
     {
       "title": "Maass Luxury",
       "category": "corp",
       "label": "Corporate",
       "media": "https://vimeo.com/1207812163",
-      "thumb": "/assets/covers/maass-luxury.jpg",
+      "thumb": "/assets/covers/maass-luxury.webp",
       "badge": "",
       "credits": "Directed by: Dinusha Chamikara\nClient: Maass Luxury",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/maass-luxury/01.webp",
+        "/assets/projects/maass-luxury/02.webp",
+        "/assets/projects/maass-luxury/03.webp",
+        "/assets/projects/maass-luxury/04.webp",
+        "/assets/projects/maass-luxury/05.webp",
+        "/assets/projects/maass-luxury/06.webp",
+        "/assets/projects/maass-luxury/07.webp",
+        "/assets/projects/maass-luxury/08.webp",
+        "/assets/projects/maass-luxury/09.webp"
+      ]
     },
     {
       "title": "AMW — Associated Motorways",
       "category": "corp",
       "label": "Corporate",
       "media": "https://vimeo.com/1207821132",
-      "thumb": "/assets/covers/amw.jpg",
+      "thumb": "/assets/covers/amw.webp",
       "badge": "",
       "credits": "Directed by & DOP: Dinusha Chamikara\nAgency: HuntersLK\nClient: AMW — Associated Motorways Private Limited",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/amw/01.webp",
+        "/assets/projects/amw/02.webp",
+        "/assets/projects/amw/03.webp",
+        "/assets/projects/amw/04.webp",
+        "/assets/projects/amw/05.webp",
+        "/assets/projects/amw/06.webp",
+        "/assets/projects/amw/07.webp",
+        "/assets/projects/amw/08.webp"
+      ]
     },
     {
       "title": "SLIIT Convocation",
       "category": "corp",
       "label": "Corporate · Event",
       "media": "https://vimeo.com/1002160764",
-      "thumb": "/assets/covers/sliit.jpg",
+      "thumb": "/assets/covers/sliit.webp",
       "badge": "",
       "credits": "Event After-Movie\nClient: SLIIT (Sri Lanka Institute of Information Technology)",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/sliit/01.webp",
+        "/assets/projects/sliit/02.webp",
+        "/assets/projects/sliit/03.webp",
+        "/assets/projects/sliit/04.webp",
+        "/assets/projects/sliit/05.webp",
+        "/assets/projects/sliit/06.webp",
+        "/assets/projects/sliit/07.webp",
+        "/assets/projects/sliit/08.webp",
+        "/assets/projects/sliit/09.webp",
+        "/assets/projects/sliit/10.webp",
+        "/assets/projects/sliit/11.webp"
+      ]
     },
     {
       "title": "Dolcea Italia — Christmas Market",
       "category": "corp",
       "label": "Corporate",
       "media": "https://vimeo.com/1207836668",
-      "thumb": "/assets/covers/dolcea-xmas.jpg",
+      "thumb": "/assets/covers/dolcea-xmas.webp",
       "badge": "",
       "credits": "DOP: Dinusha Chamikara\nClient: Dolcea Italia",
-      "published": true
+      "published": true,
+      "gallery": [
+        "/assets/projects/dolcea-xmas/01.webp",
+        "/assets/projects/dolcea-xmas/02.webp",
+        "/assets/projects/dolcea-xmas/03.webp",
+        "/assets/projects/dolcea-xmas/04.webp",
+        "/assets/projects/dolcea-xmas/05.webp",
+        "/assets/projects/dolcea-xmas/06.webp",
+        "/assets/projects/dolcea-xmas/07.webp",
+        "/assets/projects/dolcea-xmas/08.webp",
+        "/assets/projects/dolcea-xmas/09.webp",
+        "/assets/projects/dolcea-xmas/10.webp"
+      ]
     }
   ]
 }
