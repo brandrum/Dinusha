@@ -680,9 +680,9 @@ footer{
 }
 .ov-still:hover img{transform:scale(1.03)}
 
-/* Floating Back to Top Button */
+/* Floating Back to Top Button (positioned cleanly above Netlify badge) */
 .back-top{
-  position:fixed;right:22px;bottom:24px;z-index:75;
+  position:fixed;right:22px;bottom:76px;z-index:75;
   width:46px;height:46px;border-radius:50%;
   border:1px solid rgba(243,235,85,.42);
   background:rgba(13,12,11,.88);
@@ -758,5 +758,5 @@ footer{
   .ov-gallery{grid-template-columns:1fr;gap:10px}
   .lb-nav{width:38px;height:38px;font-size:22px}
   .lb-prev{left:10px}.lb-next{right:10px}
-  .back-top{right:14px;bottom:16px;width:42px;height:42px;font-size:18px}
+  .back-top{right:14px;bottom:72px;width:44px;height:44px;font-size:18px}
 }
