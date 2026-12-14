@@ -680,6 +680,23 @@ footer{
 }
 .ov-still:hover img{transform:scale(1.03)}
 
+/* Floating Back to Top Button */
+.back-top{
+  position:fixed;right:22px;bottom:24px;z-index:75;
+  width:46px;height:46px;border-radius:50%;
+  border:1px solid rgba(243,235,85,.42);
+  background:rgba(13,12,11,.88);
+  backdrop-filter:blur(14px);
+  color:var(--accent);
+  font-size:20px;line-height:1;cursor:pointer;
+  display:grid;place-items:center;
+  box-shadow:0 12px 32px rgba(0,0,0,.45);
+  opacity:0;pointer-events:none;transform:translateY(14px);
+  transition:opacity .28s ease,transform .28s ease,background .25s,color .25s,border-color .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+.back-top:hover{background:var(--accent);color:#151412;border-color:var(--accent);transform:translateY(-2px)}
+
 /* Full-screen Still Lightbox */
 .lightbox{
   position:fixed;inset:0;z-index:130;
@@ -741,4 +758,5 @@ footer{
   .ov-gallery{grid-template-columns:1fr;gap:10px}
   .lb-nav{width:38px;height:38px;font-size:22px}
   .lb-prev{left:10px}.lb-next{right:10px}
+  .back-top{right:14px;bottom:16px;width:42px;height:42px;font-size:18px}
 }

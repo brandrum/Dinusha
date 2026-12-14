@@ -574,19 +574,27 @@ function draw(filter) {
   });
 }
 
+function setActiveTab(filter, { push = false } = {}) {
+  if (!["film", "music", "corp"].includes(filter)) filter = "film";
+  document.querySelectorAll("#tabs button").forEach(b => {
+    const isOn = b.dataset.f === filter;
+    b.classList.toggle("on", isOn);
+    b.setAttribute("aria-selected", String(isOn));
+  });
+  draw(filter);
+  saveScrollState();
+  if (push) {
+    history.pushState({ view: "tab", filter }, "", `#work=${filter}`);
+  }
+}
+
 byId("tabs").addEventListener("click", e => {
   const btn = e.target.closest("button");
   if (!btn) return;
-  document.querySelectorAll("#tabs button").forEach(b => {
-    b.classList.remove("on");
-    b.setAttribute("aria-selected", "false");
-  });
-  btn.classList.add("on");
-  btn.setAttribute("aria-selected", "true");
-  draw(btn.dataset.f);
+  setActiveTab(btn.dataset.f, { push: true });
 });
 
-// Modal + Capturing Photographs Gallery + Lightbox
+// Modal + Capturing Photographs Gallery + Lightbox + History Routing
 const overlay = byId("overlay");
 const ovFrame = byId("ovFrame");
 const ovTitle = byId("ovTitle");
@@ -600,8 +608,57 @@ const ovGalleryCount = byId("ovGalleryCount");
 const lightbox = byId("lightbox");
 const lbImg = byId("lbImg");
 const lbCounter = byId("lbCounter");
+const backTopBtn = byId("backTop");
 let currentGallery = [];
 let lbIndex = 0;
+let currentModalSlug = "";
+
+function projectSlug(item, idx = -1) {
+  if (!item) return "";
+  if (item === FEATURED_ITEM || item._isFeatured) return "featured";
+  const base = (item.title || `project-${idx}`)
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  const cat = item.category || "item";
+  return base ? `${cat}-${base}` : `${cat}-${idx >= 0 ? idx : "item"}`;
+}
+
+function findProjectBySlug(slug) {
+  if (!slug) return null;
+  if (slug === "featured") return FEATURED_ITEM;
+  for (let i = 0; i < PROJECTS.length; i++) {
+    if (projectSlug(PROJECTS[i], i) === slug) return PROJECTS[i];
+  }
+  return null;
+}
+
+function saveScrollState() {
+  try {
+    sessionStorage.setItem("dc_nav_state", JSON.stringify({
+      y: window.scrollY,
+      filter: activeFilter,
+      hash: location.hash
+    }));
+  } catch {}
+}
+
+function readScrollState() {
+  try {
+    const raw = sessionStorage.getItem("dc_nav_state");
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+function updateBackTopVisibility() {
+  if (!backTopBtn) return;
+  const show = window.scrollY > 360 && (!overlay || overlay.hidden);
+  backTopBtn.classList.toggle("show", show);
+}
 
 function extractGalleryUrls(item) {
   const raw = Array.isArray(item.gallery) ? item.gallery : [];
@@ -664,32 +721,60 @@ function renderGallery(urls, title) {
     img.alt = `${title || "Project"} still ${i + 1}`;
     img.loading = "lazy";
     btn.appendChild(img);
-    btn.addEventListener("click", () => openLightbox(i));
+    btn.addEventListener("click", () => openLightbox(i, { push: true }));
     ovGallery.appendChild(btn);
   });
 }
 
-function showLightboxSlide(idx) {
+function showLightboxSlide(idx, { replaceHash = false } = {}) {
   if (!currentGallery.length || !lbImg) return;
   lbIndex = (idx + currentGallery.length) % currentGallery.length;
   lbImg.src = currentGallery[lbIndex];
   if (lbCounter) lbCounter.textContent = `${lbIndex + 1} / ${currentGallery.length}`;
+  if (replaceHash && currentModalSlug) {
+    history.replaceState(
+      { view: "lightbox", slug: currentModalSlug, photo: lbIndex + 1, filter: activeFilter },
+      "",
+      `#project=${currentModalSlug}&photo=${lbIndex + 1}`
+    );
+  }
 }
 
-function openLightbox(idx) {
+function openLightbox(idx, { push = true } = {}) {
   if (!lightbox || !currentGallery.length) return;
   showLightboxSlide(idx);
   lightbox.hidden = false;
+  if (push && currentModalSlug) {
+    history.pushState(
+      { view: "lightbox", slug: currentModalSlug, photo: lbIndex + 1, filter: activeFilter },
+      "",
+      `#project=${currentModalSlug}&photo=${lbIndex + 1}`
+    );
+  }
 }
 
-function closeLightbox() {
+function closeLightboxDOM() {
   if (!lightbox) return;
   lightbox.hidden = true;
   if (lbImg) lbImg.removeAttribute("src");
 }
 
-function openModal(item) {
+function requestCloseLightbox() {
+  if (history.state && history.state.view === "lightbox") {
+    history.back();
+  } else {
+    closeLightboxDOM();
+    if (currentModalSlug) {
+      history.replaceState({ view: "project", slug: currentModalSlug, filter: activeFilter }, "", `#project=${currentModalSlug}`);
+    }
+  }
+}
+
+function openModal(item, { push = true, slugOverride = "" } = {}) {
   if (!item) return;
+  const idx = PROJECTS.indexOf(item);
+  currentModalSlug = slugOverride || projectSlug(item, idx);
+
   ovTitle.textContent = item.title || "";
   ovSub.textContent = item.label || "";
   renderCredits(item.credits || "");
@@ -723,42 +808,148 @@ function openModal(item) {
   overlay.scrollTop = 0;
   overlay.hidden = false;
   document.body.style.overflow = "hidden";
+  updateBackTopVisibility();
+
+  if (push && currentModalSlug) {
+    saveScrollState();
+    history.pushState(
+      { view: "project", slug: currentModalSlug, filter: activeFilter },
+      "",
+      `#project=${currentModalSlug}`
+    );
+  }
 }
 
-function closeModal() {
-  closeLightbox();
+function closeModalDOM() {
+  closeLightboxDOM();
   overlay.hidden = true;
   ovFrame.textContent = "";
   if (ovGallery) ovGallery.textContent = "";
   currentGallery = [];
+  currentModalSlug = "";
   document.body.style.overflow = "";
+  updateBackTopVisibility();
+}
+
+function requestCloseModal() {
+  if (history.state && (history.state.view === "project" || history.state.view === "lightbox")) {
+    history.back();
+  } else {
+    closeModalDOM();
+    history.replaceState({ view: "tab", filter: activeFilter }, "", `#work=${activeFilter}`);
+  }
 }
 
 grid.addEventListener("click", e => {
   const card = e.target.closest(".card");
   if (!card) return;
-  openModal(PROJECTS[Number(card.dataset.idx)]);
+  openModal(PROJECTS[Number(card.dataset.idx)], { push: true });
 });
-byId("reel").addEventListener("click", () => openModal(FEATURED_ITEM));
-byId("ovClose").addEventListener("click", closeModal);
-overlay.addEventListener("click", e => { if (e.target === overlay) closeModal(); });
+byId("reel").addEventListener("click", () => openModal(FEATURED_ITEM, { push: true, slugOverride: "featured" }));
+byId("ovClose").addEventListener("click", requestCloseModal);
+overlay.addEventListener("click", e => { if (e.target === overlay) requestCloseModal(); });
 
 if (lightbox) {
-  byId("lbClose").addEventListener("click", closeLightbox);
-  byId("lbPrev").addEventListener("click", () => showLightboxSlide(lbIndex - 1));
-  byId("lbNext").addEventListener("click", () => showLightboxSlide(lbIndex + 1));
-  lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+  byId("lbClose").addEventListener("click", requestCloseLightbox);
+  byId("lbPrev").addEventListener("click", () => showLightboxSlide(lbIndex - 1, { replaceHash: true }));
+  byId("lbNext").addEventListener("click", () => showLightboxSlide(lbIndex + 1, { replaceHash: true }));
+  lightbox.addEventListener("click", e => { if (e.target === lightbox) requestCloseLightbox(); });
+}
+
+if (backTopBtn) {
+  backTopBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (location.hash && location.hash !== "#top") {
+      history.pushState(null, "", "#top");
+    }
+  });
 }
 
 document.addEventListener("keydown", e => {
   if (lightbox && !lightbox.hidden) {
-    if (e.key === "Escape") closeLightbox();
-    else if (e.key === "ArrowLeft") showLightboxSlide(lbIndex - 1);
-    else if (e.key === "ArrowRight") showLightboxSlide(lbIndex + 1);
+    if (e.key === "Escape") requestCloseLightbox();
+    else if (e.key === "ArrowLeft") showLightboxSlide(lbIndex - 1, { replaceHash: true });
+    else if (e.key === "ArrowRight") showLightboxSlide(lbIndex + 1, { replaceHash: true });
     return;
   }
-  if (e.key === "Escape" && !overlay.hidden) closeModal();
+  if (e.key === "Escape" && !overlay.hidden) requestCloseModal();
 });
+
+function applyRouteFromHash({ isInitialLoad = false } = {}) {
+  const h = location.hash || "";
+
+  if (h.startsWith("#project=")) {
+    const params = new URLSearchParams(h.slice(1));
+    const slug = params.get("project") || "";
+    const photoNum = Number(params.get("photo") || "0");
+    const item = findProjectBySlug(slug);
+    if (item) {
+      if (item.category && ["film", "music", "corp"].includes(item.category) && activeFilter !== item.category) {
+        setActiveTab(item.category, { push: false });
+      }
+      if (overlay.hidden || currentModalSlug !== slug) {
+        openModal(item, { push: false, slugOverride: slug });
+      }
+      if (photoNum >= 1 && currentGallery.length) {
+        openLightbox(photoNum - 1, { push: false });
+      } else {
+        closeLightboxDOM();
+      }
+      return;
+    }
+  }
+
+  closeModalDOM();
+
+  if (h.startsWith("#work=")) {
+    const tab = h.slice(6);
+    setActiveTab(tab, { push: false });
+    if (isInitialLoad) {
+      const saved = readScrollState();
+      if (saved && saved.hash === h && typeof saved.y === "number" && saved.y > 0) {
+        window.scrollTo(0, saved.y);
+      } else {
+        const workEl = byId("work");
+        if (workEl) workEl.scrollIntoView({ behavior: "auto", block: "start" });
+      }
+    }
+    return;
+  }
+
+  if (isInitialLoad) {
+    const navEntries = performance.getEntriesByType ? performance.getEntriesByType("navigation") : [];
+    const isReload = navEntries.length && navEntries[0].type === "reload";
+    const saved = readScrollState();
+
+    if (/^#[A-Za-z][\w-]*$/.test(h)) {
+      const target = document.querySelector(h);
+      if (saved && saved.filter && ["film", "music", "corp"].includes(saved.filter)) {
+        setActiveTab(saved.filter, { push: false });
+      }
+      if (isReload && saved && saved.hash === h && typeof saved.y === "number") {
+        window.scrollTo(0, saved.y);
+      } else if (target) {
+        document.documentElement.style.scrollBehavior = "auto";
+        target.scrollIntoView({ block: "start" });
+        document.documentElement.style.scrollBehavior = "";
+      }
+    } else if (isReload && saved) {
+      if (saved.filter && ["film", "music", "corp"].includes(saved.filter)) {
+        setActiveTab(saved.filter, { push: false });
+      }
+      if (typeof saved.y === "number" && saved.y > 0) {
+        window.scrollTo(0, saved.y);
+      }
+    }
+  }
+}
+
+window.addEventListener("popstate", () => {
+  applyRouteFromHash({ isInitialLoad: false });
+  requestAnimationFrame(revealVisibleOrAbove);
+});
+
+window.addEventListener("beforeunload", saveScrollState);
 
 // Hydrate site content and projects
 async function hydrateSite() {
@@ -797,15 +988,9 @@ async function hydrateSite() {
     setHeroVideo("/assets/hero-bg.mp4");
   } finally {
     document.documentElement.classList.remove("hydrating");
-    if (/^#[A-Za-z][\w-]*$/.test(location.hash)) {
-      const target = document.querySelector(location.hash);
-      if (target) {
-        document.documentElement.style.scrollBehavior = "auto";
-        target.scrollIntoView({ block: "start" });
-        document.documentElement.style.scrollBehavior = "";
-      }
-    }
+    applyRouteFromHash({ isInitialLoad: true });
     revealVisibleOrAbove();
+    updateBackTopVisibility();
   }
 }
 
@@ -840,9 +1025,11 @@ const topbar = byId("topbar");
 const heroVideoWrap = document.querySelector(".hero-video-wrap");
 const glow = document.querySelector(".hero-glow");
 const abPhoto = document.querySelector(".parallax-img");
+let scrollSaveTimer = 0;
 function onScroll() {
   const y = window.scrollY;
   revealVisibleOrAbove();
+  updateBackTopVisibility();
   if (topbar) topbar.classList.toggle("scrolled", y > 40);
   if (heroVideoWrap && y < 1100) {
     heroVideoWrap.style.transform = `translate3d(0, ${y * 0.22}px, 0)`;
@@ -857,6 +1044,8 @@ function onScroll() {
       abPhoto.style.transform = `translate3d(0, ${offset}px, 0)`;
     }
   }
+  clearTimeout(scrollSaveTimer);
+  scrollSaveTimer = setTimeout(saveScrollState, 180);
 }
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
