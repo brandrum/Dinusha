@@ -904,17 +904,7 @@ function applyRouteFromHash({ isInitialLoad = false } = {}) {
   if (h.startsWith("#work=")) {
     const tab = h.slice(6);
     setActiveTab(tab, { push: false });
-    if (!isInitialLoad) {
-    const fallbackTab = history.state && ["film", "music", "corp"].includes(history.state.filter)
-      ? history.state.filter
-      : "film";
-    if (activeFilter !== fallbackTab) {
-      setActiveTab(fallbackTab, { push: false });
-    }
-    return;
-  }
-
-  if (isInitialLoad) {
+    if (isInitialLoad) {
       const saved = readScrollState();
       if (saved && saved.hash === h && typeof saved.y === "number" && saved.y > 0) {
         window.scrollTo(0, saved.y);
