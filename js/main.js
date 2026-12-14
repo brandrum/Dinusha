@@ -742,6 +742,34 @@ function onScroll() {
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
+// Mobile navigation dropdown
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+function setMenu(open) {
+  if (!menuBtn || !mobileMenu) return;
+  menuBtn.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+  if (topbar) topbar.classList.toggle("menu-open", open);
+  mobileMenu.hidden = !open;
+}
+if (menuBtn && mobileMenu) {
+  menuBtn.addEventListener("click", () => setMenu(mobileMenu.hidden));
+  mobileMenu.querySelectorAll("a").forEach(a => {
+    a.addEventListener("click", () => setMenu(false));
+  });
+  document.addEventListener("click", e => {
+    if (!mobileMenu.hidden && !e.target.closest("#topbar") && !e.target.closest("#mobileMenu")) {
+      setMenu(false);
+    }
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && !mobileMenu.hidden) setMenu(false);
+  });
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 760 && !mobileMenu.hidden) setMenu(false);
+  }, { passive: true });
+}
+
 // Custom cursor
 const cursor = byId("cursor");
 if (cursor && matchMedia("(hover:hover) and (pointer:fine)").matches) {
