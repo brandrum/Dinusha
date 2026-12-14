@@ -2,17 +2,17 @@
   "seo": {
     "title": "Dinusha Chamikara | Film Director & Cinematographer",
     "description": "Dinusha Chamikara Films — Sri Lankan film director, cinematographer, and scriptwriter. Films, music videos, and corporate commercials.",
-    "og_image": "/assets/logo-full.png"
+    "og_image": "/assets/logo-full.webp"
   },
   "header": {
     "brand_name": "Dinusha Chamikara",
-    "logo": "/assets/logo-mark.png",
+    "logo": "/assets/logo-mark.webp",
     "cta_label": "book a shoot"
   },
   "hero": {
     "video_file": "/assets/hero-bg.mp4",
     "video_url": "",
-    "poster": "https://i.ytimg.com/vi/ibuRbjv6IG8/maxresdefault.jpg",
+    "poster": "/assets/covers/apteral.webp",
     "eyebrow": "Colombo, Sri Lanka · Visual Poetry in Motion",
     "headline_before": "Stories in",
     "headline_highlight": "light",
@@ -48,9 +48,21 @@
     "title": "Apteral",
     "year_suffix": "(2023)",
     "label": "Film · 2023",
-    "poster": "https://i.ytimg.com/vi/ibuRbjv6IG8/maxresdefault.jpg",
+    "poster": "/assets/covers/apteral.webp",
     "media": "https://youtu.be/ibuRbjv6IG8",
-    "credits": "Director: Dinusha Chamikara\nCast: Keshan Shashindra, Dharmapriya Dias, Ranga Herath, Awanthi Aponsu\nProducer: Thilanka Fernando · AD: Sahan Dahanayake\nMusic: Ryo Hera · PM: Sawindi Mapalagama"
+    "credits": "Director: Dinusha Chamikara\nCast: Keshan Shashindra, Dharmapriya Dias, Ranga Herath, Awanthi Aponsu\nProducer: Thilanka Fernando · AD: Sahan Dahanayake\nMusic: Ryo Hera · PM: Sawindi Mapalagama",
+    "gallery": [
+      "/assets/projects/apteral/01.webp",
+      "/assets/projects/apteral/02.webp",
+      "/assets/projects/apteral/03.webp",
+      "/assets/projects/apteral/04.webp",
+      "/assets/projects/apteral/05.webp",
+      "/assets/projects/apteral/06.webp",
+      "/assets/projects/apteral/07.webp",
+      "/assets/projects/apteral/08.webp",
+      "/assets/projects/apteral/09.webp",
+      "/assets/projects/apteral/10.webp"
+    ]
   },
   "portfolio": {
     "kicker": "Portfolio",
@@ -67,7 +79,7 @@
       "Beginning his craft at the **Nalanda College Photographic Art Society** and graduating from the **National Film Corporation of Sri Lanka**, he has contributed to major productions reaching millions of viewers — including the 1M+ view music video *Sallala Bambaru*, festival-featured debut short film *Apteral*, and recent releases *Nubata Adarei* and *Ra Sande*.",
       "Alongside narrative cinema, Dinusha collaborates closely with corporate brands in Sri Lanka and Japan, infusing every frame with cinematic finesse."
     ],
-    "photo": "/assets/about-bts.jpg",
+    "photo": "/assets/about-bts.webp",
     "photo_alt": "Dinusha Chamikara operating a cinema camera rig on set",
     "stats": [
       { "value": "17+", "label": "Music videos" },

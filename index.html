@@ -9,8 +9,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Dinusha Chamikara Films">
 <meta property="og:description" content="Visual poetry in motion. Film director and cinematographer from Colombo, Sri Lanka.">
-<meta property="og:image" content="assets/logo-full.png">
-<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:image" content="assets/logo-full.webp">
+<link rel="icon" type="image/webp" href="assets/favicon.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap">
@@ -27,7 +27,7 @@ setTimeout(function(){document.documentElement.classList.remove("hydrating");},4
 
 <header class="topbar" id="topbar">
   <a href="#top" class="brand">
-    <img id="brandLogo" src="assets/logo-mark.png" alt="Dinusha Chamikara Films logo">
+    <img id="brandLogo" src="assets/logo-mark.webp" alt="Dinusha Chamikara Films logo">
     <span id="brandName">Dinusha Chamikara</span>
   </a>
   <div class="topbar-right">
@@ -57,7 +57,7 @@ setTimeout(function(){document.documentElement.classList.remove("hydrating");},4
 <main>
   <section class="hero" id="top">
     <div class="hero-video-wrap" aria-hidden="true">
-      <video class="hero-video" id="heroVideo" autoplay loop muted playsinline preload="auto" poster="https://i.ytimg.com/vi/ibuRbjv6IG8/maxresdefault.jpg"></video>
+      <video class="hero-video" id="heroVideo" autoplay loop muted playsinline preload="auto" poster="assets/covers/apteral.webp"></video>
       <div class="hero-scrim"></div>
     </div>
     <div class="hero-glow" aria-hidden="true"></div>
@@ -161,7 +161,7 @@ setTimeout(function(){document.documentElement.classList.remove("hydrating");},4
       <span class="sec-kicker" id="reelKicker">Featured Debut Film · Festival Selection</span>
     </div>
     <button type="button" class="reel reveal" id="reel" aria-label="Play featured film Apteral">
-      <img id="reelImg" src="https://i.ytimg.com/vi/ibuRbjv6IG8/maxresdefault.jpg" alt="Apteral — Directed by Dinusha Chamikara" loading="lazy">
+      <img id="reelImg" src="assets/covers/apteral.webp" alt="Apteral — Directed by Dinusha Chamikara" loading="lazy">
       <span class="reel-shade" aria-hidden="true"></span>
       <span class="reel-badge" id="reelBadge">Featured Film</span>
       <span class="play"><s>▶</s><span id="reelPlayText">Watch <em>Apteral</em> (2023)</span></span>
@@ -202,7 +202,7 @@ setTimeout(function(){document.documentElement.classList.remove("hydrating");},4
           </div>
         </div>
         <div class="ab-photo-wrap reveal">
-          <img id="aboutPhoto" src="assets/about-bts.jpg" alt="Dinusha Chamikara operating a cinema camera rig on set" class="ab-photo parallax-img" loading="lazy">
+          <img id="aboutPhoto" src="assets/about-bts.webp" alt="Dinusha Chamikara operating a cinema camera rig on set" class="ab-photo parallax-img" loading="lazy">
         </div>
       </div>
     </div>
@@ -305,14 +305,29 @@ setTimeout(function(){document.documentElement.classList.remove("hydrating");},4
         <span class="ov-badge" id="ovSub"></span>
         <h3 id="ovTitle"></h3>
       </div>
-      <button type="button" class="ov-close" id="ovClose" aria-label="Close video">×</button>
+      <button type="button" class="ov-close" id="ovClose" aria-label="Close project">×</button>
     </div>
-    <div class="ov-frame" id="ovFrame"></div>
-    <div class="ov-details">
+    <div class="ov-details" id="ovDetails">
       <p class="ov-credits-label">Production Credits &amp; Details</p>
       <div class="ov-credits-grid" id="ovDesc"></div>
     </div>
+    <div class="ov-frame" id="ovFrame"></div>
+    <div class="ov-gallery-sec" id="ovGallerySec" hidden>
+      <div class="ov-gallery-head">
+        <p class="ov-credits-label">Capturing Photographs</p>
+        <span class="ov-gallery-count" id="ovGalleryCount"></span>
+      </div>
+      <div class="ov-gallery" id="ovGallery"></div>
+    </div>
   </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer" hidden>
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close photograph">×</button>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photograph">‹</button>
+  <img class="lb-img" id="lbImg" alt="Project still frame">
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next photograph">›</button>
+  <div class="lb-counter" id="lbCounter"></div>
 </div>
 
 <script src="js/main.js"></script>

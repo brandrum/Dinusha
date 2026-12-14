@@ -54,13 +54,13 @@ collections:
                 widget: "string"
                 required: true
                 hint: "Paste a YouTube or Vimeo link (e.g. https://youtu.be/xxxx or https://vimeo.com/123456)"
-              - label: "Cover Image (Optional for YouTube)"
+              - label: "Cover Image (WebP recommended)"
                 name: "thumb"
                 widget: "image"
                 required: false
                 media_folder: "assets/covers"
                 public_folder: "/assets/covers"
-                hint: "Leave empty to auto-use the YouTube thumbnail, or upload a custom 16:9 cover image."
+                hint: "Leave empty to auto-use the YouTube thumbnail, or upload a custom 16:9 WebP cover image."
               - label: "Corner Tag / Badge"
                 name: "badge"
                 widget: "string"
@@ -70,7 +70,28 @@ collections:
                 name: "credits"
                 widget: "text"
                 required: false
+              - label: "Capturing Photographs (Stills Gallery)"
+                name: "gallery"
+                widget: "list"
+                required: false
+                field:
+                  label: "Photograph"
+                  name: "image"
+                  widget: "image"
+                  media_folder: "assets/projects"
+                  public_folder: "/assets/projects"
                 hint: "Separate items with new lines or · (e.g. Director: Dinusha Chamikara)"
+              - label: "Capturing Photographs (Stills Gallery)"
+                name: "gallery"
+                widget: "list"
+                required: false
+                hint: "Upload project still frames / capturing photographs (WebP recommended). Displayed below the video player."
+                field:
+                  label: "Photograph"
+                  name: "image"
+                  widget: "image"
+                  media_folder: "assets/projects"
+                  public_folder: "/assets/projects"
               - label: "Published (Visible on site)"
                 name: "published"
                 widget: "boolean"
@@ -170,6 +191,16 @@ collections:
                 name: "credits"
                 widget: "text"
                 required: false
+              - label: "Capturing Photographs (Stills Gallery)"
+                name: "gallery"
+                widget: "list"
+                required: false
+                field:
+                  label: "Photograph"
+                  name: "image"
+                  widget: "image"
+                  media_folder: "assets/projects"
+                  public_folder: "/assets/projects"
 
           - label: "Brand Partners"
             name: "brands"
