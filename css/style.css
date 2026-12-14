@@ -166,7 +166,7 @@ h1,h2,h3,.brand span{font-family:'Fraunces',Georgia,serif;font-weight:300;line-h
   .topbar nav .nav-cta{padding:7px 13px;font-size:12px}
   .menu-btn{display:inline-flex}
 }
-@media (max-width:380px){
+@media (max-width:480px){
   .topbar nav .nav-cta{display:none}
 }
 
@@ -330,11 +330,11 @@ h1,h2,h3,.brand span{font-family:'Fraunces',Georgia,serif;font-weight:300;line-h
   margin-bottom:28px;
 }
 .clients-logos{
-  max-width:1280px;
+  max-width:1120px;
   margin:auto;
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
-  gap:22px 28px;
+  grid-template-columns:repeat(4,1fr);
+  gap:26px 28px;
   align-items:center;
   justify-items:center;
 }
