@@ -48,7 +48,8 @@ function parseMedia(raw) {
         kind: "yt",
         id,
         embedUrl: `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`,
-        autoThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+        autoThumb: `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`,
+        fallbackThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
       };
     }
   }
@@ -82,7 +83,8 @@ function parseMedia(raw) {
           kind: "yt",
           id,
           embedUrl: `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`,
-          autoThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+          autoThumb: `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`,
+          fallbackThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
         };
       }
     }
@@ -98,7 +100,8 @@ function parseMedia(raw) {
           kind: "yt",
           id,
           embedUrl: `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`,
-          autoThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+          autoThumb: `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`,
+          fallbackThumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
         };
       }
     }
@@ -115,7 +118,8 @@ function parseMedia(raw) {
         return {
           kind: "vm",
           id,
-          embedUrl: `https://player.vimeo.com/video/${id}?autoplay=1&dnt=1&transparent=0${hParam}`
+          embedUrl: `https://player.vimeo.com/video/${id}?autoplay=1&dnt=1&transparent=0${hParam}`,
+          vimeoUrl: `https://vimeo.com/${id}`
         };
       }
     }
@@ -517,6 +521,25 @@ function draw(filter) {
     img.src = thumbSrc;
     img.alt = p.title || "";
     img.loading = "lazy";
+    if (!p.thumb && mediaInfo.kind === "yt" && mediaInfo.fallbackThumb) {
+      img.addEventListener("error", () => {
+        if (img.src !== mediaInfo.fallbackThumb) img.src = mediaInfo.fallbackThumb;
+      }, { once: true });
+      img.addEventListener("load", () => {
+        if (img.naturalWidth === 120 && img.src !== mediaInfo.fallbackThumb) {
+          img.src = mediaInfo.fallbackThumb;
+        }
+      }, { once: true });
+    } else if (!p.thumb && mediaInfo.kind === "vm" && mediaInfo.vimeoUrl) {
+      fetch(`https://vimeo.com/api/oembed.json?url=${encodeURIComponent(mediaInfo.vimeoUrl)}&width=1280`)
+        .then(r => (r.ok ? r.json() : null))
+        .then(meta => {
+          if (meta && meta.thumbnail_url) {
+            img.src = meta.thumbnail_url.replace(/_\d+x\d+/, "_1280");
+          }
+        })
+        .catch(() => {});
+    }
     card.appendChild(img);
 
     const shade = document.createElement("span");
